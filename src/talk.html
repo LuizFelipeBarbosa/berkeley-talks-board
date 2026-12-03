@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<head>
 <!-- One talk's own page, for search engines and shared links. tools/seo.py fills the
      double-brace slots (already escaped) from talks.json; Tailwind scans this file, so its
      classes land in site.css. -->
@@ -30,6 +31,8 @@
   try { var th = localStorage.getItem("btb-theme"); if (th === "light" || th === "dark") document.documentElement.setAttribute("data-theme", th); } catch (e) {}
 </script>
 {{jsonld}}
+</head>
+<body>
 <div class="isolate relative flex min-h-svh flex-col">
   <header class="sticky top-[env(safe-area-inset-top,0px)] z-30 border-b bg-background/80 backdrop-blur-md">
     <div class="gutter mx-auto flex h-14 max-w-5xl items-center gap-3">
@@ -73,4 +76,5 @@
      relative overflow-hidden rounded-xl border bg-muted h-56 sm:h-80 absolute inset-0 size-full object-cover object-[50%_25%] scale-125 opacity-70 blur-lg
      mx-auto block max-h-[28rem] w-auto max-w-full
      dt dd font-medium text-muted-foreground min-w-0 btn-outline -mt-2 sm:mt-0 sm:col-span-2 -->
+</body>
 </html>

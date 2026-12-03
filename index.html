@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-site-verification" content="w5rImsVcxpiNw5wEwcj3ZfjhIfsQlQT-8etPztbPqdE" />
@@ -36,6 +37,8 @@
   try { var th = localStorage.getItem("btb-theme"); if (th === "light" || th === "dark") document.documentElement.setAttribute("data-theme", th); } catch (e) {}
 </script>
 
+</head>
+<body>
 <div class="isolate relative flex min-h-svh flex-col">
   <!-- Top bar. The tower in the logo is a working clock set to Berkeley time. -->
   <header class="sticky top-[env(safe-area-inset-top,0px)] z-30 border-b bg-background/80 backdrop-blur-md">
@@ -581,4 +584,5 @@
 })();
 </script>
 
+</body>
 </html>

@@ -30,7 +30,11 @@ html = open(page, encoding="utf-8").read()
 style = open(css, encoding="utf-8").read().replace("</style", "<\\/style")
 assert "/*__CSS__*/" in html, "placeholder missing"
 body = html.replace("/*__CSS__*/", style, 1)
-doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
+# Explicit <head> and <body>: Google's site verification looks for its tag inside a real <head>.
+BODY = '\n<div class="isolate relative flex min-h-svh flex-col">'
+assert body.count(BODY) >= 1, "body start missing"
+head_part, body_part = body.split(BODY, 1)
+doc = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
        # Google Search Console ownership check for berkeleytalks.com (keep it, or the site un-verifies).
        '<meta name="google-site-verification" content="w5rImsVcxpiNw5wEwcj3ZfjhIfsQlQT-8etPztbPqdE" />\n'
@@ -58,7 +62,7 @@ doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
        # Search engines: the site's name (talk pages and sitemap.xml come from tools/seo.py).
        '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite",'
        '"name":"Berkeley Talks","alternateName":"berkeleytalks.com","url":"https://berkeleytalks.com/",'
-       '"description":"Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, refreshed every morning."}</script>\n') + body + "\n</html>\n"
+       '"description":"Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, refreshed every morning."}</script>\n') + head_part + "\n</head>\n<body>" + BODY + body_part + "\n</body>\n</html>\n"
 open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
 open(os.path.join(site, "site.css"), "w", encoding="utf-8").write(open(css, encoding="utf-8").read())
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
