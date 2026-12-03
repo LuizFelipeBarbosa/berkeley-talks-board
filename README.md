@@ -11,7 +11,7 @@ An independent list, not affiliated with UC Berkeley. Rooms and times change, so
 - `src/page.html`, `src/input.css`: the page's source, styled with [coss ui](https://coss.com/ui) tokens and recipes on Tailwind CSS v4.
 - `tools/build.sh`: rebuilds `index.html` from `src/` (it also writes `artifact.html`, a copy without the document wrapper, which isn't kept here).
 - `tools/md_to_json.py`: turns a Markdown table of talks into `talks.json` (with `--links`, also writes each talk's event page).
-- `tools/event_images.py`: fills each talk's `image` (the event's own picture, else a related one: the speaker's photo, the host's or the venue's) and `url` (the event's own page, else the host's events page), keeping a cache so only new talks are looked up.
+- `tools/event_images.py`: fills each talk's `image` (the event's own picture, else the speaker's headshot, else the host's or the venue's photo; `image_kind` says which, and speaker photos are cropped toward the face), restores titles the source shortened with "…", and `url` (the event's own page, else the host's events page), keeping a cache so only new talks are looked up.
 - `netlify.toml`: Netlify serves the repo root as is, with no build step.
 
 ## talks.json
@@ -50,3 +50,5 @@ Replace `talks.json`, commit and push to `main`. Netlify publishes the new list 
 ## Changing the page
 
 Edit `src/`, run `bash tools/build.sh`, commit the rebuilt `index.html`.
+
+Analytics: `index.html` loads Plausible Analytics (`data-domain="berkeleytalks.com"`), added by `tools/build.sh`. No cookies.

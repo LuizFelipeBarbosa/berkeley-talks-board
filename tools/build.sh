@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Rebuild the page from src/page.html + src/input.css (Tailwind v4, coss ui theme).
 # Writes two files beside src/:
-#   index.html     a full HTML document (doctype, charset, mobile viewport) for the
+#   index.html     a full HTML document (doctype, charset, mobile viewport, Plausible
+#                  Analytics) for the
 #                  website (Netlify, berkeleytalks.com)
 #   artifact.html  the same page without the document wrapper, for the claude.ai
 #                  artifact, which adds its own
@@ -28,7 +29,9 @@ style = open(css, encoding="utf-8").read().replace("</style", "<\\/style")
 assert "/*__CSS__*/" in html, "placeholder missing"
 body = html.replace("/*__CSS__*/", style, 1)
 doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
-       '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n') + body + "\n</html>\n"
+       '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+       # Plausible Analytics (website only, not the claude.ai artifact).
+       '<script defer data-domain="berkeleytalks.com" src="https://plausible.io/js/script.js"></script>\n') + body + "\n</html>\n"
 open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
 print(f"built index.html and artifact.html: {len(html)//1024} KB markup + {len(style)//1024} KB css")

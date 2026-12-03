@@ -146,7 +146,7 @@
     </div>
     <div class="overflow-y-auto px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))]">
       <div id="sCover" class="mt-4"></div>
-      <h2 id="sTitle" class="mt-4 font-heading text-2xl leading-tight tracking-tight text-balance"></h2>
+      <h2 id="sTitle" class="mt-4 font-heading text-2xl leading-tight tracking-tight text-balance [overflow-wrap:anywhere]"></h2>
       <dl id="sFacts" class="mt-5 divide-y rounded-xl border text-sm"></dl>
       <div class="mt-5 grid gap-2">
         <a id="sCal" target="_blank" rel="noopener noreferrer" class="relative inline-flex h-10 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary bg-primary px-[calc(--spacing(3.5)-1px)] text-base font-medium text-primary-foreground shadow-xs shadow-primary/24 outline-none inset-shadow-[0_1px_rgb(255_255_255/0.14)] hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background active:shadow-none sm:h-9 sm:text-sm">
@@ -200,7 +200,7 @@
   var BADGE_OUTLINE = BADGE + " border-border bg-transparent text-muted-foreground dark:bg-input/32";
   var BADGE_WARN = BADGE + " border-dashed border-input bg-transparent text-muted-foreground";
   var BADGE_SKY = BADGE + " border-transparent bg-sky-soft text-sky";
-  var CARD = "relative flex w-full min-h-28 cursor-pointer overflow-hidden rounded-xl border bg-card bg-clip-padding text-left text-card-foreground shadow-xs/5 outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring sm:min-h-24 dark:hover:bg-input/32";
+  var CARD = "relative flex h-40 w-full cursor-pointer overflow-hidden rounded-xl border bg-card bg-clip-padding text-left text-card-foreground shadow-xs/5 outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring sm:h-28 dark:hover:bg-input/32";
   var TYPE_LABEL = { hackathon: "Hackathon", meetup: "Meetup", workshop: "Workshop", "demo day": "Demo day", conference: "Conference", deadline: "Deadline", competition: "Competition" };
   var REG_LABEL = { required: "Register", application: "Apply", approval: "Approval", paid: "Paid" };
   var REG_TEXT = { required: "Registration or RSVP required on the host's page", application: "Application required on the host's page", approval: "Host approves sign-ups", paid: "Paid ticket" };
@@ -241,7 +241,7 @@
     var a = TYPE_ART[t.type] || AREA_ART[t.area] || [hashN(t.area || "") % 360, "calendar"];
     var n = hashN(t.id || t.title);
     var src = imgSrc(t.image);
-    var img = src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="absolute inset-0 size-full ' + (contain ? "object-contain" : "object-cover") + '">' : "";
+    var img = src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="absolute inset-0 size-full ' + (contain ? "object-contain" : t.image_kind === "speaker" ? "object-cover object-[50%_20%]" : "object-cover") + '">' : "";
     return '<span class="cover ' + cls + '" style="--h:' + a[0] + ";--x:" + (12 + n % 76) + "%;--y:" + (8 + (n >> 4) % 70) + '%" aria-hidden="true">'
       + '<svg viewBox="0 0 24 24" class="' + (iconCls || "size-6 sm:size-5") + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICON[a[1]] + "</svg>" + img + "</span>";
   }
@@ -326,17 +326,17 @@
     var meta = [t.speaker, t.location].filter(Boolean).map(esc).join(sep);
     return '<li><button type="button" data-open="' + t.id + '" class="' + CARD + (past ? " opacity-80" : "") + '">'
       + cover(t, "w-26 self-stretch sm:w-36", "size-7")
-      + '<span class="grid min-w-0 flex-1 content-start gap-x-5 px-3.5 py-3 sm:grid-cols-[5.5rem_minmax(0,1fr)_12rem] sm:px-5 sm:py-4">'
+      + '<span class="grid min-w-0 flex-1 content-start gap-x-5 overflow-hidden px-3.5 py-3 sm:grid-cols-[5.5rem_minmax(0,1fr)_12rem] sm:px-5 sm:py-4">'
       +   '<span class="hidden pt-0.5 font-mono tabular-nums sm:block">' + timeCol + "</span>"
       +   '<span class="min-w-0">'
-      +     '<span class="mb-1 flex flex-wrap items-center gap-x-1.5 gap-y-1 sm:hidden"><span class="mr-0.5 font-mono text-[13px] font-medium tabular-nums">' + timeLine + "</span>" + tags(t) + "</span>"
-      +     '<span class="line-clamp-3 font-medium leading-snug text-pretty sm:line-clamp-none sm:pt-0.5">' + esc(t.title) + '<span class="hidden sm:inline">' + tags(t) + "</span></span>"
+      +     '<span class="mb-1 flex items-center gap-x-1.5 overflow-hidden whitespace-nowrap sm:hidden"><span class="mr-0.5 font-mono text-[13px] font-medium tabular-nums">' + timeLine + "</span>" + tags(t) + "</span>"
+      +     '<span class="line-clamp-2 font-medium leading-snug text-pretty sm:pt-0.5">' + esc(t.title) + '<span class="hidden sm:inline">' + tags(t) + "</span></span>"
       +     (t.speaker ? '<span class="mt-1 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.speaker) + "</span>" : "")
       +     (t.location ? '<span class="mt-0.5 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.location) + "</span>" : "")
-      +     (meta ? '<span class="mt-1 hidden text-sm text-muted-foreground [overflow-wrap:anywhere] sm:block">' + meta + "</span>" : "")
+      +     (meta ? '<span class="mt-1 hidden truncate text-sm text-muted-foreground sm:block">' + meta + "</span>" : "")
       +     '<span class="mt-1 block truncate text-xs text-muted-foreground/90 sm:hidden">' + host + "</span>"
       +   "</span>"
-      +   '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
+      +   '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:line-clamp-3">' + host + "</span>"
       + "</span></button></li>";
   }
   // Where the "now" line goes in today's list: before the first talk that hasn't started.

@@ -13,7 +13,8 @@ Files:
                "alt:<talk id>": {"image", "kind": "speaker"|"host"|"venue"|"topic"|null, "source", "checked"}
                (a related picture for a talk whose event has none of its own)
                "hostpage:<host>": {"page": url, "checked"}  (the host's own events page)
-  merge also sets each talk's "url" (its "Event page" button): the doc's link, else the event
+  merge sets "image_kind" ("event", or the related kind; the page crops "speaker" photos
+  toward the face) and each talk's "url" (its "Event page" button): the doc's link, else the event
   page found by search ("id:" entry), else the host's events page (and "url_kind": "host").
   A talk with none gets no button. Never a search-engine link.
 
@@ -28,6 +29,9 @@ Commands:
         rewrites talks.json. A results file is a JSON array of
         {"url": page, "image", "kind"} (for pages), {"id", "page", "image", "kind"} (for events),
         or {"id", "image", "kind": speaker|host|venue|topic|null, "source"} (related pictures),
+        or {"id", "title", "speaker", "source"} (full text for a title or speaker the doc
+        shortened with "…"; used only when it begins with the shortened text, or when
+        "replaces": true because the event page now gives a different title),
         or {"id", "page", "host_page"} (event pages found for talks with no link; host_page is
         the host's events page, used when page is null).
         A talk's own event picture always wins; a related picture is used only when there is none.
@@ -72,6 +76,10 @@ def merge(talks_p, links_p, cache_p, results):
     for rp in results:
         for r in load(rp, []):
             entry = {"image": r.get("image"), "kind": r.get("kind"), "checked": today}
+            if r.get("id") and "title" in r and "image" not in r:
+                cache["full:" + r["id"]] = {"title": r.get("title"), "speaker": r.get("speaker"),
+                                            "replaces": bool(r.get("replaces")), "checked": today}
+                continue
             if r.get("id") and "host_page" in r:
                 old = cache.get("id:" + r["id"], {})
                 cache["id:" + r["id"]] = {**old, "page": r.get("page") or old.get("page"), "checked": today}
@@ -104,14 +112,23 @@ def merge(talks_p, links_p, cache_p, results):
     for t in data["talks"]:
         img = chosen.get(t["id"])
         alt = cache.get("alt:" + t["id"]) or {}
+        t.pop("image_kind", None)
         if img and img not in shared:
-            t["image"] = img
+            t["image"], t["image_kind"] = img, "event"
             n += 1
         elif alt.get("kind") in ALT_KINDS and usable(alt.get("image")):
-            t["image"] = alt["image"]
+            t["image"], t["image_kind"] = alt["image"], alt["kind"]
             n_alt += 1
         else:
             t.pop("image", None)
+    # Titles and speakers that the doc shortened with "…": use the event page's full text.
+    for t in data["talks"]:
+        full = cache.get("full:" + t["id"]) or {}
+        for k in ("title", "speaker"):
+            v, short = full.get(k), (t.get(k) or "")
+            if short.endswith("…") and isinstance(v, str) and len(v) <= 400 and "<" not in v \
+                    and (full.get("replaces") or v.startswith(short[:-1].rstrip()[:40])):
+                t[k] = v.strip()
     n_url = n_host = 0
     for t in data["talks"]:
         t.pop("url_kind", None)
