@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-02",
  "timezone": "America/Los_Angeles",
- "count": 191,
+ "count": 239,
  "talks": [
   {
    "id": "89f2bb017f",
@@ -14,7 +14,10 @@
    "online": false,
    "host": "Simons Institute for the Theory of Computing",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "452065d66f",
@@ -27,7 +30,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1a7ee07ebf",
@@ -40,7 +46,10 @@
    "online": false,
    "host": "Institute of European Studies (also Townsend Center)",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "0c989755e4",
@@ -53,7 +62,10 @@
    "online": true,
    "host": "College of Environmental Design",
    "area": "Environment & design",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d05a08a7a1",
@@ -66,7 +78,10 @@
    "online": false,
    "host": "UC Berkeley Public Health",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "561e1f2b11",
@@ -79,7 +94,10 @@
    "online": false,
    "host": "Townsend Center for the Humanities",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d0f3ae9a15",
@@ -92,7 +110,10 @@
    "online": false,
    "host": "Plant and Microbial Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "fdc22050be",
@@ -105,7 +126,10 @@
    "online": false,
    "host": "Institute of Governmental Studies (listing says closed to the public)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "09ac298837",
@@ -118,7 +142,10 @@
    "online": false,
    "host": "Population Sciences",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "278b860f03",
@@ -131,7 +158,10 @@
    "online": true,
    "host": "Helen Wills Neuroscience Institute",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "f78e72d974",
@@ -144,7 +174,10 @@
    "online": false,
    "host": "Institute of Personality and Social Research",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "e985441626",
@@ -157,7 +190,10 @@
    "online": false,
    "host": "Archaeological Research Facility",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "52462f42d3",
@@ -170,7 +206,10 @@
    "online": true,
    "host": "School of Information",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9cebdb3dae",
@@ -183,7 +222,10 @@
    "online": false,
    "host": "Helen Diller Institute for Jewish Law and Israel Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
   },
   {
    "id": "bb16012b68",
@@ -196,7 +238,10 @@
    "online": false,
    "host": "Berkeley Atmospheric Sciences Center (BASC)",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "319624545f",
@@ -209,7 +254,10 @@
    "online": false,
    "host": "Space Sciences Laboratory",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "7eac063ed1",
@@ -222,7 +270,10 @@
    "online": false,
    "host": "Civil & Environmental Engineering - Geosystems",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2d8d0144b7",
@@ -235,7 +286,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "01513ef110",
@@ -248,7 +302,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "705a163815",
@@ -261,7 +318,10 @@
    "online": false,
    "host": "Probability Seminar / Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4422ac08e1",
@@ -274,7 +334,10 @@
    "online": false,
    "host": "Geography",
    "area": "Environment & design",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "5a4f0bf2d3",
@@ -287,7 +350,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "ea32b84cf9",
@@ -300,7 +366,10 @@
    "online": false,
    "host": "Energy and Resources Group (cross-listed Blum Center)",
    "area": "Environment & design",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4a170e57e8",
@@ -313,7 +382,10 @@
    "online": false,
    "host": "Bioengineering",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "8a485a0579",
@@ -326,7 +398,10 @@
    "online": false,
    "host": "Metabolic Biology / Rausser College of Natural Resources",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "11d5df6a46",
@@ -339,7 +414,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "a0580d6d9b",
@@ -352,7 +430,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "cf694d96ad",
@@ -365,7 +446,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "7c54d48a9c",
@@ -378,7 +462,10 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "34be2a826e",
@@ -391,7 +478,10 @@
    "online": false,
    "host": "The Berkeley Forum (with UC Berkeley Journalism)",
    "area": "Public forums",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c775d319c4",
@@ -404,7 +494,10 @@
    "online": true,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "ce29465857",
@@ -417,7 +510,26 @@
    "online": false,
    "host": "Berkeley Law",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "4074a35def",
+   "title": "Technology Policy Career Discussions and Networking (URAP end-of-semester event)",
+   "date": "2026-12-03",
+   "end_date": null,
+   "time": "08:45",
+   "speaker": "Panels moderated by Lindsay Rand and Andrew Reddie",
+   "location": "Graduate Theological Union, 3rd floor board room (RSVP; aimed at URAP students)",
+   "online": false,
+   "host": "Berkeley Risk and Security Lab (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "workshop",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "6c0d2fa16c",
@@ -430,7 +542,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "3fd9a9b3f9",
@@ -443,7 +558,10 @@
    "online": false,
    "host": "UC Berkeley Public Health",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "748ee20811",
@@ -456,7 +574,10 @@
    "online": false,
    "host": "Unconfirmed (third-party listing only)",
    "area": "Other",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "52baa0cd11",
@@ -469,7 +590,10 @@
    "online": false,
    "host": "Haas School of Business",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "b4f08eee4f",
@@ -482,7 +606,26 @@
    "online": false,
    "host": "UC Berkeley Library",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "38946e2d51",
+   "title": "Blueprint II Demo Day: 25 teams in AI, robotics, hardware and bio",
+   "date": "2026-12-03",
+   "end_date": null,
+   "time": "12:30",
+   "speaker": null,
+   "location": "Founders Inc. campus, Fort Mason, San Francisco (approval required)",
+   "online": false,
+   "host": "Founders, Inc. (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "demo day",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "7652b3a4a5",
@@ -495,7 +638,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "661bf116c1",
@@ -508,7 +654,10 @@
    "online": false,
    "host": "Integrative Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "50655c2556",
@@ -521,7 +670,10 @@
    "online": false,
    "host": "Haas School of Business (cross-listed BIBS)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "41da8cfc01",
@@ -534,7 +686,10 @@
    "online": false,
    "host": "Haas School of Business (cross-listed BIBS)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "7f9b5aca21",
@@ -547,7 +702,10 @@
    "online": false,
    "host": "Astronomy Department",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2986961616",
@@ -560,7 +718,10 @@
    "online": false,
    "host": "Astronomy Department",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "b700a0843b",
@@ -573,7 +734,10 @@
    "online": false,
    "host": "Ancient History and Mediterranean Archaeology",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "27158d7544",
@@ -586,7 +750,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "a077dbe484",
@@ -599,7 +766,10 @@
    "online": false,
    "host": "Center for Computational Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "cca8971fcb",
@@ -612,7 +782,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1d29a25d70",
@@ -625,7 +798,10 @@
    "online": true,
    "host": "Environmental Science, Policy, and Management",
    "area": "Environment & design",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "860e06f573",
@@ -638,7 +814,10 @@
    "online": false,
    "host": "Astronomy",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "08cebe9083",
@@ -651,7 +830,10 @@
    "online": false,
    "host": "Department of Neuroscience",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "5bcb7969af",
@@ -664,7 +846,10 @@
    "online": true,
    "host": "Berkeley Cosmology Group / LBNL",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c893f5a3e9",
@@ -677,7 +862,10 @@
    "online": false,
    "host": "Earth & Planetary Science",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "6e20b72ce4",
@@ -690,7 +878,10 @@
    "online": false,
    "host": "Theater, Dance, and Performance Studies",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "dd014d5c15",
@@ -703,7 +894,10 @@
    "online": false,
    "host": "Department of Philosophy",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "307c0d6ec9",
@@ -716,7 +910,10 @@
    "online": false,
    "host": "Center for Science, Technology, Medicine & Society (CSTMS)",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "008e93abd5",
@@ -729,7 +926,10 @@
    "online": false,
    "host": "Center for Middle Eastern Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c6e99f0b3d",
@@ -742,7 +942,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "87077a645a",
@@ -755,7 +958,10 @@
    "online": false,
    "host": "Institute for South Asia Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "3c9e6b684a",
@@ -768,7 +974,10 @@
    "online": false,
    "host": "Berkeley Law; also listed by Othering & Belonging",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "14090c97d6",
@@ -781,7 +990,10 @@
    "online": false,
    "host": "History of Art",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "ed5fd26b8d",
@@ -794,7 +1006,10 @@
    "online": true,
    "host": "Center for Korean Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4d98164b09",
@@ -807,7 +1022,26 @@
    "online": false,
    "host": "The Magnes Collection of Jewish Art and Life",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "423500706d",
+   "title": "AI Tinkerers SF: Agent Infrastructure Night",
+   "date": "2026-12-03",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": null,
+   "location": "San Francisco (approval required; about 40 seats)",
+   "online": false,
+   "host": "AI Tinkerers San Francisco (via AI Tinkerers)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "meetup",
+   "registration": "approval",
+   "via": "AI Tinkerers"
   },
   {
    "id": "303915afa7",
@@ -820,7 +1054,10 @@
    "online": true,
    "host": "Civil and Environmental Engineering",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "973bab8278",
@@ -833,7 +1070,10 @@
    "online": false,
    "host": "BAMPFA with California magazine and Cal Alumni Association",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "34465b87f2",
@@ -842,11 +1082,14 @@
    "end_date": null,
    "time": "19:10",
    "speaker": "Tom Steyer",
-   "location": "Location TBD",
+   "location": "Dwinelle Hall",
    "online": false,
    "host": "The Berkeley Forum",
    "area": "Public forums",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "6d48467caf",
@@ -859,7 +1102,10 @@
    "online": false,
    "host": "Berkeley Law",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "346ef89601",
@@ -872,7 +1118,26 @@
    "online": false,
    "host": "African American Studies",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "022e9c68da",
+   "title": "super{set} Hackathon: Making Agents Reliable in the Enterprise",
+   "date": "2026-12-04",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "super{set} (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "a1791d2613",
@@ -885,7 +1150,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d562b91364",
@@ -898,7 +1166,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "ef6adb701c",
@@ -911,7 +1182,10 @@
    "online": false,
    "host": "Agricultural & Resource Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "78b9566686",
@@ -924,7 +1198,10 @@
    "online": false,
    "host": "Berkeley Initiative of Behavioral Science (BIBS)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "eb97e42232",
@@ -937,7 +1214,10 @@
    "online": false,
    "host": "Center for Japanese Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "65077676d7",
@@ -950,7 +1230,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c7ed9311a1",
@@ -963,7 +1246,10 @@
    "online": false,
    "host": "Center for Buddhist Studies",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "11b3277e04",
@@ -976,7 +1262,10 @@
    "online": false,
    "host": "Haas School of Business",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "7bcc7e74c7",
@@ -989,7 +1278,10 @@
    "online": true,
    "host": "Berkeley Language Center",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "6b1472e050",
@@ -1002,7 +1294,10 @@
    "online": false,
    "host": "Music",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "beca5be31f",
@@ -1015,7 +1310,10 @@
    "online": true,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "a574a04c53",
@@ -1028,7 +1326,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9778430ad6",
@@ -1041,7 +1342,26 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "85f07c6b34",
+   "title": "Draki Pink Hackathon: build a consumer mobile app",
+   "date": "2026-12-04",
+   "end_date": null,
+   "time": "16:00",
+   "speaker": null,
+   "location": "Wefunder, San Francisco (approval required)",
+   "online": false,
+   "host": "Draki (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "66a1e1ae37",
@@ -1054,7 +1374,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "dd073ec688",
@@ -1067,7 +1390,10 @@
    "online": false,
    "host": "Group in Logic and the Methodology of Science",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c2798031d7",
@@ -1080,7 +1406,26 @@
    "online": false,
    "host": "Art Practice",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "e0548dd730",
+   "title": "Berkeley AI Builders Hackathon",
+   "date": "2026-12-04",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": null,
+   "location": "Dwinelle Hall (registration required with a berkeley.edu email)",
+   "online": false,
+   "host": "BCSSA Career Development, with Qoder (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "b4ad1c298e",
@@ -1093,7 +1438,26 @@
    "online": false,
    "host": "African American Studies",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "414cb659cb",
+   "title": "Punk Software Hack Night: AI for Consumer Rights (date unconfirmed)",
+   "date": "2026-12-04",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": null,
+   "location": "San Francisco (registration required)",
+   "online": false,
+   "host": "Imbue (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": true,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "a17e7c1669",
@@ -1106,7 +1470,106 @@
    "online": false,
    "host": "Cal Performances",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "paid",
+   "via": null
+  },
+  {
+   "id": "12b8660f2d",
+   "title": "Claude San Francisco Build Day: Release Before Ready",
+   "date": "2026-12-05",
+   "end_date": null,
+   "time": "09:00",
+   "speaker": null,
+   "location": "Finix, San Francisco (approval required; waitlist)",
+   "online": false,
+   "host": "Claude Community (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
+  },
+  {
+   "id": "d2648dd627",
+   "title": "Hackallax: hardware hackathon presented by Parallax & Anthropic",
+   "date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "time": "09:00",
+   "speaker": null,
+   "location": "Parallax factory, San Francisco (application required)",
+   "online": false,
+   "host": "Parallax and Anthropic (via Cerebral Valley)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "application",
+   "via": "Cerebral Valley"
+  },
+  {
+   "id": "77ad0ca091",
+   "title": "MomenTUM Hackathon (open to Berkeley students)",
+   "date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "time": "09:00",
+   "speaker": null,
+   "location": "Antler, San Francisco (approval required)",
+   "online": false,
+   "host": "TUM.ai with Modal and Cognition (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
+  },
+  {
+   "id": "7b5e12d303",
+   "title": "Sapiens: a hackathon for human intelligence (students)",
+   "date": "2026-12-05",
+   "end_date": null,
+   "time": "09:00",
+   "speaker": null,
+   "location": "Entrepreneurs First, San Francisco (registration required)",
+   "online": false,
+   "host": "Entrepreneurs First and 529 Labs (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
+  },
+  {
+   "id": "d899cc0d1b",
+   "title": "Bay Area AI War Room, Berkeley Edition",
+   "date": "2026-12-05",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "Victory Point Cafe, Shattuck Ave (RSVP)",
+   "online": false,
+   "host": "Bay Area AI War Room (via Meetup)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "meetup",
+   "registration": "required",
+   "via": "Meetup"
+  },
+  {
+   "id": "ed547b2ea9",
+   "title": "ITCHATHON: solve actual problems",
+   "date": "2026-12-05",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "European Startup Embassy, San Francisco (registration required)",
+   "online": false,
+   "host": "ITCH, with Base44 (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "f91aff12ee",
@@ -1119,7 +1582,58 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "1a5d068b16",
+   "title": "Threat Intelligence & Threat Modelling Hackathon (AI security sprint)",
+   "date": "2026-12-05",
+   "end_date": "2026-12-06",
+   "time": null,
+   "speaker": null,
+   "location": "Security Level 5 hub, San Francisco (approval required)",
+   "online": false,
+   "host": "Apart Research and Security Level 5 (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
+  },
+  {
+   "id": "b413c77cab",
+   "title": "BI x Notion x ASUS Designathon",
+   "date": "2026-12-06",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "Jacobs Institute for Design Innovation, Room 310 (registration required; organizers' sign-up form closes Fri Dec 4)",
+   "online": false,
+   "host": "Notion @ UC Berkeley (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
+  },
+  {
+   "id": "05edda9a72",
+   "title": "Berkeley Trading Competition 2027: applications close (competition is Feb 27–28)",
+   "date": "2026-12-06",
+   "end_date": null,
+   "time": "23:59",
+   "speaker": null,
+   "location": "UC Berkeley (application required)",
+   "online": false,
+   "host": "Traders at Berkeley (via club site)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "deadline",
+   "registration": "application",
+   "via": "club site"
   },
   {
    "id": "987cca1506",
@@ -1132,7 +1646,10 @@
    "online": true,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "7b23bddeb0",
@@ -1145,7 +1662,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9e3439e74b",
@@ -1158,7 +1678,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2e6bd7554a",
@@ -1171,7 +1694,10 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "0bbb2c6903",
@@ -1184,7 +1710,10 @@
    "online": false,
    "host": "Herbert Wertheim School of Optometry & Vision Science",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "dd33a254cd",
@@ -1197,7 +1726,10 @@
    "online": false,
    "host": "Population Sciences",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "98d36a3dc4",
@@ -1210,7 +1742,10 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "64331f18b9",
@@ -1223,7 +1758,10 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "ac24e15b0c",
@@ -1236,7 +1774,10 @@
    "online": false,
    "host": "Industrial Engineering and Operations Research",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "cedf6343f9",
@@ -1249,7 +1790,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "05425c745b",
@@ -1262,7 +1806,10 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "efe81a57aa",
@@ -1275,7 +1822,10 @@
    "online": false,
    "host": "Energy Institute at Haas (with LBNL)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "f58e0f21e7",
@@ -1288,7 +1838,10 @@
    "online": false,
    "host": "Berkeley Center for New Media",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9e6dbf64c8",
@@ -1301,7 +1854,10 @@
    "online": false,
    "host": "History of Art (also Townsend Center)",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "a44f8ca85a",
@@ -1314,7 +1870,26 @@
    "online": false,
    "host": "Simons Institute for the Theory of Computing",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "87bc2fa304",
+   "title": "Agentic Finance Summit: agentic payments and billing",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "09:30",
+   "speaker": null,
+   "location": "AWS Builder Loft, San Francisco (approval required)",
+   "online": false,
+   "host": "Flexprice (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "conference",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "707a128454",
@@ -1327,7 +1902,10 @@
    "online": true,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "b3e30bb801",
@@ -1340,7 +1918,10 @@
    "online": true,
    "host": "UC Berkeley Library",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
   },
   {
    "id": "53d3b7a8b0",
@@ -1353,7 +1934,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "45e534c6a4",
@@ -1366,7 +1950,10 @@
    "online": false,
    "host": "Haas School of Business (cross-listed BIBS)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d8b2f6b186",
@@ -1379,7 +1966,26 @@
    "online": true,
    "host": "UC Berkeley Library + Authors Alliance",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
+  },
+  {
+   "id": "6392c9e76c",
+   "title": "UC Berkeley Cybersecurity Clinic Showcase",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "11:00",
+   "speaker": null,
+   "location": "621 Sutardja Dai Hall",
+   "online": false,
+   "host": "Center for Long-Term Cybersecurity (School of Information)",
+   "area": "Engineering & computing",
+   "unconfirmed": false,
+   "type": "demo day",
+   "registration": null,
+   "via": null
   },
   {
    "id": "bbc1c350c6",
@@ -1392,7 +1998,10 @@
    "online": false,
    "host": "Unconfirmed (third-party listing only)",
    "area": "Other",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4ba3aaabb1",
@@ -1405,7 +2014,10 @@
    "online": false,
    "host": "UC Berkeley Library",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4aa9d01643",
@@ -1418,7 +2030,10 @@
    "online": false,
    "host": "Haas School of Business",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "f4850ec22c",
@@ -1431,7 +2046,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1fb7b3f101",
@@ -1444,7 +2062,10 @@
    "online": true,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "b2efcf027c",
@@ -1457,7 +2078,10 @@
    "online": false,
    "host": "Simons Institute for the Theory of Computing",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "6f3c34d1b2",
@@ -1466,11 +2090,30 @@
    "end_date": null,
    "time": "16:00",
    "speaker": "California State Chief Information Officer",
-   "location": null,
+   "location": "Banatao Auditorium, Sutardja Dai Hall",
    "online": false,
    "host": "CITRIS Tech Policy Initiative",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "b79d5c0586",
+   "title": "Haas VC Speaker Series, Session 6: Founder & Funder, Building Physical AI",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "16:00",
+   "speaker": "Adarsh Kulkarni (Foundry Robotics), Roman Leal (LEAP Global Partners)",
+   "location": "Chou Hall N100 (approval required; seats mostly for the class)",
+   "online": false,
+   "host": "Berkeley Haas VC Speaker Series (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "017b90d083",
@@ -1483,7 +2126,42 @@
    "online": false,
    "host": "Center for Science, Technology, Medicine & Society (CSTMS)",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "02c4ee6b79",
+   "title": "Agentic AI Year in Review (panel)",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "17:00",
+   "speaker": null,
+   "location": "GitHub, San Francisco",
+   "online": false,
+   "host": "Bay Area Research in NLP and ML (via Meetup)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": "Meetup"
+  },
+  {
+   "id": "a458d9a4d6",
+   "title": "Claude Holiday Build Day (Claude Community x Apify)",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "17:00",
+   "speaker": null,
+   "location": "Hellyeah, San Francisco (approval required)",
+   "online": false,
+   "host": "Claude Community (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "6dbc2ce7ed",
@@ -1496,7 +2174,42 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "9fb8dba298",
+   "title": "AI Tinkerers in Cybersecurity: inaugural SF meetup",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": "Rene Brandel (Casco), Allie Howe (Keycard) and others",
+   "location": "Casco, San Francisco (approval required)",
+   "online": false,
+   "host": "AI Tinkerers San Francisco (via AI Tinkerers)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "meetup",
+   "registration": "approval",
+   "via": "AI Tinkerers"
+  },
+  {
+   "id": "5fff4dff6c",
+   "title": "Intelligence and Consciousness in AI and Children",
+   "date": "2026-12-08",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": "Alison Gopnik (UC Berkeley Psychology)",
+   "location": "Berkeley Gateway Accelerator, downtown Berkeley (approval required)",
+   "online": false,
+   "host": "Berkeley Gateway Accelerator (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "4dc0f75d89",
@@ -1509,7 +2222,10 @@
    "online": true,
    "host": "Greater Good Science Center",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2cce90c4ac",
@@ -1522,7 +2238,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "5040394ea3",
@@ -1535,7 +2254,10 @@
    "online": false,
    "host": "Berkeley Public Health / CTML",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1aeae7d969",
@@ -1548,7 +2270,10 @@
    "online": false,
    "host": "Berkeley Art Museum & Pacific Film Archive",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2047e339fc",
@@ -1561,7 +2286,10 @@
    "online": false,
    "host": "Electrical Engineering & Computer Sciences",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "8dc501a940",
@@ -1574,7 +2302,10 @@
    "online": false,
    "host": "Helen Wills Neuroscience Institute",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "63fa07f3ab",
@@ -1587,7 +2318,10 @@
    "online": false,
    "host": "Institute of Personality and Social Research",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "72e9183760",
@@ -1600,7 +2334,10 @@
    "online": false,
    "host": "Unconfirmed (third-party listing only)",
    "area": "Other",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c22a5f56eb",
@@ -1613,7 +2350,10 @@
    "online": false,
    "host": "Equity and Inclusion",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
   },
   {
    "id": "40c4da16e5",
@@ -1626,7 +2366,10 @@
    "online": false,
    "host": "College of Computing, Data Science, and Society (CDSS)",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "406e1172d6",
@@ -1639,7 +2382,10 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "00bfcd711f",
@@ -1652,7 +2398,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9822a1dd9b",
@@ -1665,7 +2414,26 @@
    "online": false,
    "host": "Probability Seminar / Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "199c8231c2",
+   "title": "Claude x Sim Hackathon: agentic workflows",
+   "date": "2026-12-09",
+   "end_date": null,
+   "time": "16:00",
+   "speaker": null,
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "Sim and Anthropic (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "37f727aeff",
@@ -1678,7 +2446,10 @@
    "online": true,
    "host": "Institute for the Study of Societal Issues",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "81ee11cb8c",
@@ -1691,7 +2462,26 @@
    "online": false,
    "host": "Department of Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "be5d2fdd24",
+   "title": "Codex Community Hack Night: Video Generation Jam",
+   "date": "2026-12-09",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": null,
+   "location": "San Francisco",
+   "online": false,
+   "host": "HackerSquad (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": null,
+   "via": "Luma"
   },
   {
    "id": "4d4f68fb90",
@@ -1704,7 +2494,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2963b84e29",
@@ -1717,7 +2510,10 @@
    "online": false,
    "host": "Haas School of Business (cross-listed BIBS)",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "917ef70a99",
@@ -1730,7 +2526,26 @@
    "online": false,
    "host": "Unconfirmed (third-party listing only)",
    "area": "Other",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "ef6602a9d2",
+   "title": "Cybersecurity Fall 2026 Capstone Project Showcase (MICS)",
+   "date": "2026-12-10",
+   "end_date": null,
+   "time": "16:00",
+   "speaker": null,
+   "location": null,
+   "online": false,
+   "host": "School of Information",
+   "area": "Engineering & computing",
+   "unconfirmed": false,
+   "type": "demo day",
+   "registration": null,
+   "via": null
   },
   {
    "id": "3df7b83579",
@@ -1743,7 +2558,10 @@
    "online": false,
    "host": "Department of Philosophy",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "44348f2ade",
@@ -1756,7 +2574,26 @@
    "online": false,
    "host": "Mathematics",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "ea919dcd8f",
+   "title": "Fireside chat with Haya Odeh, Replit co-founder and head of design",
+   "date": "2026-12-10",
+   "end_date": null,
+   "time": "16:30",
+   "speaker": "Haya Odeh (Replit)",
+   "location": "The Gateway, Lecture Hall 1210 (RSVP)",
+   "online": false,
+   "host": "MTC Berkeley (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "ff5b7ef789",
@@ -1769,7 +2606,26 @@
    "online": false,
    "host": "History of Art",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "9fe06bd343",
+   "title": "Durable Agents Hack Day: Agents That Won't Quit",
+   "date": "2026-12-11",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "AWS Builder Loft, San Francisco (approval required; photo ID, 18+)",
+   "online": false,
+   "host": "HackerSquad (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "da8cc8b5f4",
@@ -1782,7 +2638,10 @@
    "online": false,
    "host": "Berkeley Lab INPA",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "c978e409f0",
@@ -1795,7 +2654,42 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "984d3de919",
+   "title": "SCET Collider Cup XIX + Startup Expo: student venture pitches",
+   "date": "2026-12-11",
+   "end_date": null,
+   "time": "13:00",
+   "speaker": null,
+   "location": "Jarvis Auditorium, Grimes Engineering Center (RSVP)",
+   "online": false,
+   "host": "Sutardja Center for Entrepreneurship & Technology (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "demo day",
+   "registration": "required",
+   "via": "Luma"
+  },
+  {
+   "id": "3c54b889dd",
+   "title": "The Great Business Bake Off: an AI agent hackathon",
+   "date": "2026-12-11",
+   "end_date": null,
+   "time": "13:00",
+   "speaker": "Hosts Hamel Husain, Shreya Shankar, Tomasz Tunguz",
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "Theory Ventures (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "5207853998",
@@ -1808,7 +2702,10 @@
    "online": false,
    "host": "BAMPFA with the Center for Interdisciplinary Critical Inquiry",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "bd91c1195e",
@@ -1821,7 +2718,10 @@
    "online": false,
    "host": "Department of Philosophy",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1a3acbf8e6",
@@ -1834,7 +2734,58 @@
    "online": false,
    "host": "Citrin Center for Public Opinion",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "e30e9a3420",
+   "title": "Claude Community x Tavily Build Day",
+   "date": "2026-12-12",
+   "end_date": null,
+   "time": "08:45",
+   "speaker": null,
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "Claude Community (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
+  },
+  {
+   "id": "fdd7aed507",
+   "title": "Merry Shipmas SF: in-person kickoff, then a week of building online",
+   "date": "2026-12-12",
+   "end_date": "2026-12-19",
+   "time": "10:00",
+   "speaker": null,
+   "location": "Frontier Tower, San Francisco (RSVP)",
+   "online": false,
+   "host": "NERDCONF with Nebius (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
+  },
+  {
+   "id": "4021e34701",
+   "title": "Santa's Agenthon: Build Agents, Save Christmas",
+   "date": "2026-12-12",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "1Password Developers (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "430e5c1ad4",
@@ -1847,7 +2798,26 @@
    "online": false,
    "host": "Department of Philosophy",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "ae19c35470",
+   "title": "Edge Cases #005: FreeToken, running large LLMs locally",
+   "date": "2026-12-12",
+   "end_date": null,
+   "time": "12:00",
+   "speaker": "Shuo Yang (UC Berkeley EECS)",
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "AGI, Inc. (via Luma)",
+   "area": "Tech & startups",
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "41de91d64a",
@@ -1860,7 +2830,10 @@
    "online": false,
    "host": "BAMPFA with the Center for Interdisciplinary Critical Inquiry",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "9db7b715c1",
@@ -1873,7 +2846,10 @@
    "online": false,
    "host": "Population Sciences",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "03ba1058f6",
@@ -1886,7 +2862,10 @@
    "online": true,
    "host": "Berkeley Law",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "84b760809a",
@@ -1899,7 +2878,26 @@
    "online": false,
    "host": "History of Art",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "4b1574dc74",
+   "title": "Agentic AI Hackathon 2.0",
+   "date": "2026-12-15",
+   "end_date": null,
+   "time": "09:30",
+   "speaker": null,
+   "location": "AWS Builder Loft, San Francisco (approval required)",
+   "online": false,
+   "host": "Devnovate (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "bccc7261ae",
@@ -1912,7 +2910,10 @@
    "online": true,
    "host": "UC Berkeley Library",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
   },
   {
    "id": "18abdb5e73",
@@ -1925,7 +2926,26 @@
    "online": true,
    "host": "Berkeley Cosmology Group / LBNL",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "253bd744f6",
+   "title": "Data and AI Hackathon 2.0",
+   "date": "2026-12-17",
+   "end_date": null,
+   "time": "09:30",
+   "speaker": null,
+   "location": "AWS Builder Loft, San Francisco (approval required)",
+   "online": false,
+   "host": "Devnovate (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "204f42b59f",
@@ -1938,7 +2958,10 @@
    "online": true,
    "host": "Berkeley Cosmology Group / LBNL",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "25635e95d5",
@@ -1951,7 +2974,42 @@
    "online": false,
    "host": "Unconfirmed (third-party listing only)",
    "area": "Other",
-   "unconfirmed": true
+   "unconfirmed": true,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "116fc5af8f",
+   "title": "Data Science Fall 2026 Capstone Project Showcase (MIDS)",
+   "date": "2026-12-17",
+   "end_date": null,
+   "time": "17:00",
+   "speaker": null,
+   "location": "online (Zoom)",
+   "online": true,
+   "host": "School of Information",
+   "area": "Engineering & computing",
+   "unconfirmed": false,
+   "type": "demo day",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "d868685b80",
+   "title": "Trading Agents Winterhack (Christmas Edition): build and trade agents",
+   "date": "2026-12-18",
+   "end_date": null,
+   "time": "09:30",
+   "speaker": null,
+   "location": "AWS Builder Loft, San Francisco (registration required; photo ID, 18+)",
+   "online": false,
+   "host": "Finch.AI with Fetch.ai (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "555656022d",
@@ -1964,7 +3022,10 @@
    "online": false,
    "host": "Berkeley Lab INPA",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d8f6119054",
@@ -1977,7 +3038,42 @@
    "online": false,
    "host": "Economics",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "69416fbf70",
+   "title": "Robotics Inference Hackathon (24 hours)",
+   "date": "2027-01-09",
+   "end_date": "2027-01-10",
+   "time": "09:00",
+   "speaker": null,
+   "location": "San Francisco (application required)",
+   "online": false,
+   "host": "General Instinct and Manifest Ventures (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "application",
+   "via": "Luma"
+  },
+  {
+   "id": "4c2d7a49a1",
+   "title": "Open Agentic Web Challenge: online hackathon submissions due",
+   "date": "2027-01-11",
+   "end_date": null,
+   "time": "08:00",
+   "speaker": null,
+   "location": "online (registration required)",
+   "online": true,
+   "host": "Cognizant AI Lab (via Devpost)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "deadline",
+   "registration": "required",
+   "via": "Devpost"
   },
   {
    "id": "38132a1e0f",
@@ -1990,7 +3086,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "266e628ff3",
@@ -2003,7 +3102,26 @@
    "online": false,
    "host": "Center for Workplace Culture and Innovation, Haas",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "e36d1150dc",
+   "title": "Robot Hackathon: Sim to Real (West)",
+   "date": "2027-01-14",
+   "end_date": "2027-01-15",
+   "time": "09:00",
+   "speaker": null,
+   "location": "Robotics Center of Silicon Valley, San Francisco (approval required)",
+   "online": false,
+   "host": "Viam (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "fcc226f463",
@@ -2016,7 +3134,26 @@
    "online": true,
    "host": "UC Berkeley Library",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "required",
+   "via": null
+  },
+  {
+   "id": "65aa2b7923",
+   "title": "Bay Area Hackathon: agentic AI for non-engineers",
+   "date": "2027-01-15",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "UC Berkeley campus, room not listed (RSVP)",
+   "online": false,
+   "host": "Agentic AI Institute (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "402bfe8683",
@@ -2029,7 +3166,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "5fe58a9ad4",
@@ -2042,7 +3182,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "cd5c83f266",
@@ -2055,7 +3198,10 @@
    "online": false,
    "host": "Simons Institute for the Theory of Computing",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "10a8254728",
@@ -2068,7 +3214,10 @@
    "online": false,
    "host": "Center for Race and Gender",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "bb32703907",
@@ -2081,7 +3230,10 @@
    "online": false,
    "host": "Center for Latin American and Caribbean Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "fb9ff9cc1b",
@@ -2094,7 +3246,10 @@
    "online": false,
    "host": "Center for Race and Gender",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "92dc3b5b58",
@@ -2107,7 +3262,26 @@
    "online": false,
    "host": "Department of Neuroscience",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "d762233b55",
+   "title": "Stoneleap AI no-code game jam (UC Berkeley students)",
+   "date": "2027-01-21",
+   "end_date": null,
+   "time": "18:00",
+   "speaker": null,
+   "location": "UC Berkeley (RSVP)",
+   "online": false,
+   "host": "StoneLeap (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "required",
+   "via": "Luma"
   },
   {
    "id": "286d43a6af",
@@ -2120,7 +3294,10 @@
    "online": false,
    "host": "Center for Race and Gender",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "3e4107c53b",
@@ -2133,7 +3310,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "89c71da9f3",
@@ -2146,7 +3326,42 @@
    "online": false,
    "host": "Institute of East Asian Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "66a93e3ed7",
+   "title": "Earth Hacks 2027",
+   "date": "2027-01-23",
+   "end_date": null,
+   "time": "09:00",
+   "speaker": null,
+   "location": "San Francisco, venue to be announced (approval required)",
+   "online": false,
+   "host": "CodeStarters (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
+  },
+  {
+   "id": "15dcf26496",
+   "title": "SF x MIT Hack Day: Peptides, Claims vs Evidence",
+   "date": "2027-01-23",
+   "end_date": null,
+   "time": "10:00",
+   "speaker": null,
+   "location": "AGI House SF (approval required)",
+   "online": false,
+   "host": "AGI House (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "6c4e491fa3",
@@ -2159,7 +3374,10 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "34e6365503",
@@ -2172,7 +3390,10 @@
    "online": false,
    "host": "Berkeley Art Museum & Pacific Film Archive",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "85ced9e530",
@@ -2185,7 +3406,26 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "293b60c42d",
+   "title": "Twilio Voice AI Hackathon: online submissions due",
+   "date": "2027-01-25",
+   "end_date": null,
+   "time": "17:00",
+   "speaker": null,
+   "location": "online (registration required)",
+   "online": true,
+   "host": "Twilio (via Devpost)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "deadline",
+   "registration": "required",
+   "via": "Devpost"
   },
   {
    "id": "bcfd19577b",
@@ -2198,7 +3438,10 @@
    "online": false,
    "host": "Berkeley Law",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "997748bf09",
@@ -2211,7 +3454,10 @@
    "online": false,
    "host": "Center for Targeted Machine Learning & Causal Inference",
    "area": "Engineering & computing",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "4859b18698",
@@ -2224,7 +3470,10 @@
    "online": false,
    "host": "Berkeley Art Museum & Pacific Film Archive",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "8719f79d5b",
@@ -2237,7 +3486,10 @@
    "online": true,
    "host": "Institute of European Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "34b6b00de7",
@@ -2250,7 +3502,10 @@
    "online": false,
    "host": "Center for Middle Eastern Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "56d7e17aca",
@@ -2263,7 +3518,10 @@
    "online": false,
    "host": "Molecular and Cell Biology",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "5770057e18",
@@ -2276,7 +3534,10 @@
    "online": true,
    "host": "California Reading & Literature Project",
    "area": "Social science, law & business",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "0486615dfb",
@@ -2289,7 +3550,10 @@
    "online": false,
    "host": "Berkeley Center for New Media (with LAEP)",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d8c98d25e9",
@@ -2302,7 +3566,10 @@
    "online": true,
    "host": "Archaeological Research Facility",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "e6197f0b5a",
@@ -2315,7 +3582,10 @@
    "online": false,
    "host": "Berkeley Center for New Media (with LAEP)",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "1e937dfe17",
@@ -2328,7 +3598,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "3d725603c0",
@@ -2341,7 +3614,10 @@
    "online": false,
    "host": "Institute of European Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "72cc527ed6",
@@ -2354,7 +3630,10 @@
    "online": false,
    "host": "Department of Neuroscience",
    "area": "Life sciences & health",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "92ab47d3bd",
@@ -2367,7 +3646,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "0f13e7f535",
@@ -2380,7 +3662,10 @@
    "online": false,
    "host": "Center for Latin American and Caribbean Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "b5893ea3db",
@@ -2393,7 +3678,10 @@
    "online": false,
    "host": "Folklore Program",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "6b7e558c5a",
@@ -2406,7 +3694,10 @@
    "online": false,
    "host": "Department of Ancient Greek and Roman Studies",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2d1e09cf30",
@@ -2419,7 +3710,26 @@
    "online": false,
    "host": "Berkeley Art Museum & Pacific Film Archive",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
+  },
+  {
+   "id": "9ad5266558",
+   "title": "Agents & APIs Hackathon, Postman x Anthropic (date unconfirmed)",
+   "date": "2027-01-29",
+   "end_date": null,
+   "time": "09:30",
+   "speaker": null,
+   "location": "San Francisco (approval required)",
+   "online": false,
+   "host": "Postman (via Luma)",
+   "area": "Hackathons",
+   "unconfirmed": true,
+   "type": "hackathon",
+   "registration": "approval",
+   "via": "Luma"
   },
   {
    "id": "3b69909983",
@@ -2432,7 +3742,26 @@
    "online": false,
    "host": "Center for Latin American and Caribbean Studies",
    "area": "Global & area studies",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": "application",
+   "via": null
+  },
+  {
+   "id": "b8b6bcb4a3",
+   "title": "Global Game Jam 2027 @ DG717",
+   "date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "time": "10:00",
+   "speaker": null,
+   "location": "San Francisco (18+)",
+   "online": false,
+   "host": "DG717 (via Eventbrite)",
+   "area": "Hackathons",
+   "unconfirmed": false,
+   "type": "hackathon",
+   "registration": null,
+   "via": "Eventbrite"
   },
   {
    "id": "547c18408b",
@@ -2445,7 +3774,10 @@
    "online": false,
    "host": "College of Chemistry",
    "area": "Science & math",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "d60b915802",
@@ -2458,7 +3790,10 @@
    "online": false,
    "host": "Berkeley Art Museum & Pacific Film Archive",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "eb467015ab",
@@ -2471,7 +3806,10 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   },
   {
    "id": "2f3e1787c7",
@@ -2484,7 +3822,10 @@
    "online": false,
    "host": "BAMPFA",
    "area": "Humanities & arts",
-   "unconfirmed": false
+   "unconfirmed": false,
+   "type": "talk",
+   "registration": null,
+   "via": null
   }
  ]
 }

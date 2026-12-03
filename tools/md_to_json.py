@@ -89,8 +89,8 @@ def registration_for(where):
     return None
 
 
-def area_for(host, typ="talk"):
-    if typ == "hackathon" or (typ == "deadline" and "hack" in host.lower()):
+def area_for(host, typ="talk", title=""):
+    if typ == "hackathon" or (typ == "deadline" and "hack" in (host + " " + title).lower()):
         return "Hackathons"
     if VIA_RE.search(host):
         return "Tech & startups"
@@ -166,7 +166,7 @@ def main():
         talks.append({
             "id": tid, "title": title, "date": date, "end_date": end, "time": time,
             "speaker": clean(speaker), "location": where_c, "online": online,
-            "host": host, "area": area_for(host, typ), "unconfirmed": unconfirmed,
+            "host": host, "area": area_for(host, typ, title), "unconfirmed": unconfirmed,
             "type": typ, "registration": registration_for(where_c),
             "via": via.group(1).strip() if via else None,
         })
