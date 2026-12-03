@@ -159,8 +159,8 @@
             <span id="sShareLabel">Share</span>
           </button>
           <a id="sFind" target="_blank" rel="noopener noreferrer" class="btn-outline">
-            <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            Event page
+            <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+            <span id="sFindLabel">Event page</span>
           </a>
         </div>
         <textarea id="sCopy" readonly hidden rows="4" aria-label="Talk details to copy" class="mt-1 w-full resize-none rounded-lg border border-input bg-muted px-3 py-2 font-mono text-xs leading-relaxed outline-none focus-visible:ring-2 focus-visible:ring-ring"></textarea>
@@ -424,7 +424,7 @@
     var details = (t.speaker ? "Speaker: " + t.speaker + "\n" : "") + "Host: " + hostName(t.host) + "\n\nFrom Berkeley Talks Board. Check the host's page before you go.";
     return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(t.title) + "&dates=" + dates + "&ctz=" + encodeURIComponent(TZ) + (t.location ? "&location=" + encodeURIComponent(t.location) : "") + "&details=" + encodeURIComponent(details);
   }
-  function findUrl(t) { return "https://www.google.com/search?q=" + encodeURIComponent(t.title.replace(/…$/, "") + " " + hostName(t.host) + " " + (t.via || "Berkeley")); }
+  function pageUrl(t) { var v = t.url; return typeof v === "string" && v.length <= 800 && /^https:\/\/[a-z0-9.-]+(?::443)?(?:\/[^\s"'<>\\]*)?$/i.test(v) && !/(^|\.)google\./i.test(v.split("/")[2]) ? v : null; }
   function shareText(t) { return [t.title, whenText(t, false) + " (Pacific)", t.location, t.speaker, hostName(t.host)].filter(Boolean).join("\n"); }
 
   var lastFocus = null, current = null;
@@ -440,7 +440,11 @@
       return '<div class="grid grid-cols-[5rem_1fr] gap-3 px-3.5 py-2.5"><dt class="text-muted-foreground">' + f[0] + '</dt><dd class="min-w-0 [overflow-wrap:anywhere]">' + f[1] + "</dd></div>";
     }).join("");
     $("sCal").href = gcalUrl(t);
-    $("sFind").href = findUrl(t);
+    var pu = pageUrl(t);
+    $("sFind").hidden = !pu;
+    if (pu) $("sFind").href = pu; else $("sFind").removeAttribute("href");
+    $("sFindLabel").textContent = t.url_kind === "host" ? "Host's events" : "Event page";
+    $("sShare").classList.toggle("col-span-2", !pu);
     $("sCopy").hidden = true; $("sShareLabel").textContent = "Share";
     var dlg = $("sheet");
     if (!dlg.open) {

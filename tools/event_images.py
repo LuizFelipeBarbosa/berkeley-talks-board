@@ -10,14 +10,27 @@ Files:
                {"page:<url>": {"image": url|null, "kind": "specific"|"default"|null, "checked": date},
                 "id:<talk id>": {"page": url|null, "image": ..., "kind": ..., "checked": date}}
                ("id:" entries are for talks whose doc row has no link, found by search)
+               "alt:<talk id>": {"image", "kind": "speaker"|"host"|"venue"|"topic"|null, "source", "checked"}
+               (a related picture for a talk whose event has none of its own)
+               "hostpage:<host>": {"page": url, "checked"}  (the host's own events page)
+  merge also sets each talk's "url" (its "Event page" button): the doc's link, else the event
+  page found by search ("id:" entry), else the host's events page (and "url_kind": "host").
+  A talk with none gets no button. Never a search-engine link.
 
 Commands:
   todo  talks.json links.json cache.json out_todo.json
         Writes the lookups still to do: {"pages": [url, ...], "events": [{id,title,date,host,where}, ...]}
+  todo-alt talks.json links.json cache.json out_todo.json
+        After merge: writes the talks that still have no picture and no "alt:" entry yet,
+        as [{id,title,speaker,host,where,date,area,type,page}, ...], for a related-picture lookup.
   merge talks.json links.json cache.json [results.json ...]
         Adds lookup results to the cache, then sets "image" on every talk from it and
         rewrites talks.json. A results file is a JSON array of
-        {"url": page, "image", "kind"} (for pages) or {"id", "page", "image", "kind"} (for events).
+        {"url": page, "image", "kind"} (for pages), {"id", "page", "image", "kind"} (for events),
+        or {"id", "image", "kind": speaker|host|venue|topic|null, "source"} (related pictures),
+        or {"id", "page", "host_page"} (event pages found for talks with no link; host_page is
+        the host's events page, used when page is null).
+        A talk's own event picture always wins; a related picture is used only when there is none.
 """
 import datetime as dt
 import json
@@ -27,6 +40,7 @@ from collections import defaultdict
 
 IMG_RE = re.compile(r"^https://[a-z0-9.-]+(?::443)?/[^\s\"'<>\\]*$", re.I)
 DEBRIS_RE = re.compile(r"%3c|%3e|%22|</|/>", re.I)
+ALT_KINDS = {"speaker", "host", "venue", "topic"}
 DEFAULT_RE = re.compile(r"(^|[/_-])(default|placeholder|site[-_]?logo|og[-_]?default|share[-_]?default)([._/-]|$)", re.I)
 
 
@@ -58,7 +72,16 @@ def merge(talks_p, links_p, cache_p, results):
     for rp in results:
         for r in load(rp, []):
             entry = {"image": r.get("image"), "kind": r.get("kind"), "checked": today}
-            if r.get("url"):
+            if r.get("id") and "host_page" in r:
+                old = cache.get("id:" + r["id"], {})
+                cache["id:" + r["id"]] = {**old, "page": r.get("page") or old.get("page"), "checked": today}
+                t = next((t for t in data["talks"] if t["id"] == r["id"]), None)
+                if t and r.get("host_page"):
+                    cache["hostpage:" + t["host"]] = {"page": r["host_page"], "checked": today}
+                continue
+            if r.get("id") and (r.get("kind") in ALT_KINDS or ("source" in r and "page" not in r)):
+                cache["alt:" + r["id"]] = {"image": r.get("image"), "kind": r.get("kind"), "source": r.get("source"), "checked": today}
+            elif r.get("url"):
                 cache["page:" + r["url"]] = entry
             elif r.get("id"):
                 entry["page"] = r.get("page")
@@ -77,23 +100,54 @@ def merge(talks_p, links_p, cache_p, results):
         if t["id"] in chosen:
             users[chosen[t["id"]]].add(t["title"])
     shared = {u for u, titles in users.items() if len(titles) >= 3}
-    n = 0
+    n = n_alt = 0
     for t in data["talks"]:
         img = chosen.get(t["id"])
+        alt = cache.get("alt:" + t["id"]) or {}
         if img and img not in shared:
             t["image"] = img
             n += 1
+        elif alt.get("kind") in ALT_KINDS and usable(alt.get("image")):
+            t["image"] = alt["image"]
+            n_alt += 1
         else:
             t.pop("image", None)
+    n_url = n_host = 0
+    for t in data["talks"]:
+        t.pop("url_kind", None)
+        page = links.get(t["id"]) or (cache.get("id:" + t["id"]) or {}).get("page")
+        hp = (cache.get("hostpage:" + t["host"]) or {}).get("page")
+        if usable(page) and "google." not in page:
+            t["url"] = page
+            n_url += 1
+        elif usable(hp) and "google." not in hp:
+            t["url"], t["url_kind"] = hp, "host"
+            n_host += 1
+        else:
+            t.pop("url", None)
     json.dump(data, open(talks_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{n} of {len(data['talks'])} talks have their event's own picture"
+    print(f"{n_url} talks link to their event page, {n_host} to the host's events page")
+    print(f"{n} of {len(data['talks'])} talks have their event's own picture, {n_alt} a related one"
           + (f"; dropped {len(shared)} shared default image(s)" if shared else ""))
+
+
+def todo_alt(talks_p, links_p, cache_p, out_p):
+    talks = load(talks_p, {})["talks"]
+    links, cache = load(links_p, {}), load(cache_p, {})
+    rows = [{"id": t["id"], "title": t.get("title"), "speaker": t.get("speaker"), "host": t.get("host"),
+             "where": t.get("location"), "date": t.get("date"), "area": t.get("area"), "type": t.get("type"),
+             "page": links.get(t["id"])}
+            for t in talks if not t.get("image") and "alt:" + t["id"] not in cache]
+    json.dump(rows, open(out_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"to look up: {len(rows)} talks without a picture")
 
 
 if __name__ == "__main__":
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == "todo":
         todo(*args)
+    elif cmd == "todo-alt":
+        todo_alt(*args)
     elif cmd == "merge":
         merge(args[0], args[1], args[2], args[3:])
     else:

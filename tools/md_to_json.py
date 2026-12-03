@@ -173,6 +173,7 @@ def main():
             "host": host, "area": area_for(host, typ, title), "unconfirmed": unconfirmed,
             "type": typ, "registration": registration_for(where_c),
             "via": via.group(1).strip() if via else None,
+            "url": lm.group(2) if lm and lm.group(2).startswith("https://") else None,
         })
     talks.sort(key=lambda t: (t["date"], t["time"] or "99:99", t["title"]))
     data = {"generated": generated.isoformat(), "timezone": "America/Los_Angeles",

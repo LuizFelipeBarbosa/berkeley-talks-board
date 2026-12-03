@@ -11,7 +11,7 @@ An independent list, not affiliated with UC Berkeley. Rooms and times change, so
 - `src/page.html`, `src/input.css`: the page's source, styled with [coss ui](https://coss.com/ui) tokens and recipes on Tailwind CSS v4.
 - `tools/build.sh`: rebuilds `index.html` from `src/` (it also writes `artifact.html`, a copy without the document wrapper, which isn't kept here).
 - `tools/md_to_json.py`: turns a Markdown table of talks into `talks.json` (with `--links`, also writes each talk's event page).
-- `tools/event_images.py`: fills each talk's `image` from its event page's picture, keeping a cache so only new talks are looked up.
+- `tools/event_images.py`: fills each talk's `image` (the event's own picture, else a related one: the speaker's photo, the host's or the venue's) and `url` (the event's own page, else the host's events page), keeping a cache so only new talks are looked up.
 - `netlify.toml`: Netlify serves the repo root as is, with no build step.
 
 ## talks.json
@@ -39,7 +39,7 @@ An independent list, not affiliated with UC Berkeley. Rooms and times change, so
 }
 ```
 
-Optional fields: `type` (talk, hackathon, meetup, workshop, demo day, conference, deadline, competition), `registration` (required, application, approval, paid), `via` (the event site it came from) and `image`, the event's own picture (its flyer or the image its event page shares) as an https address, or a path inside the site such as `img/<name>.webp`. Images are not downloaded; the browser loads them, and talks without one (or whose image fails to load) get a drawn cover in their area's colour and icon.
+Optional fields: `url` (the event's own page, opened by the "Event page" button; with `url_kind: "host"` it is the host's events page), `type` (talk, hackathon, meetup, workshop, demo day, conference, deadline, competition), `registration` (required, application, approval, paid), `via` (the event site it came from) and `image`, the event's own picture (its flyer or the image its event page shares) as an https address, or a path inside the site such as `img/<name>.webp`. Images are not downloaded; the browser loads them, and talks without one (or whose image fails to load) get a drawn cover in their area's colour and icon.
 
 `date` is the first day (Pacific), `end_date` the last day of a multi-day event or `null`, `time` a 24-hour start time or `null`. `id` is the first 10 hex digits of `sha1("date|time|title")`. No links, emails, phone numbers or codes go in any field; the page builds its own calendar and search links from the fields.
 
