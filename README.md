@@ -6,10 +6,10 @@ An independent list, not affiliated with UC Berkeley. Rooms and times change, so
 
 ## What's here
 
-- `index.html`: the page, already built (CSS inlined). It loads `talks.json` from beside itself and does the grouping, filtering and hiding of past talks in the browser, in Pacific time.
+- `index.html`: the page, already built as a full HTML document (CSS inlined). It loads `talks.json` from beside itself and does the grouping, filtering and hiding of past talks in the browser, in Pacific time.
 - `talks.json`: the data. A daily refresh only changes this file.
 - `src/page.html`, `src/input.css`: the page's source, styled with [coss ui](https://coss.com/ui) tokens and recipes on Tailwind CSS v4.
-- `tools/build.sh`: rebuilds `index.html` from `src/`.
+- `tools/build.sh`: rebuilds `index.html` from `src/` (it also writes `artifact.html`, a copy without the document wrapper, which isn't kept here).
 - `tools/md_to_json.py`: turns a Markdown table of talks into `talks.json`.
 - `netlify.toml`: Netlify serves the repo root as is, with no build step.
 
@@ -37,6 +37,8 @@ An independent list, not affiliated with UC Berkeley. Rooms and times change, so
   ]
 }
 ```
+
+Optional fields: `type` (talk, hackathon, meetup, workshop, demo day, conference, deadline, competition), `registration` (required, application, approval, paid), `via` (the event site it came from) and `image`, a picture as a path inside the site such as `img/89f2bb017f.webp`. Talks without an image get a drawn cover in their area's colour and icon.
 
 `date` is the first day (Pacific), `end_date` the last day of a multi-day event or `null`, `time` a 24-hour start time or `null`. `id` is the first 10 hex digits of `sha1("date|time|title")`. No links, emails, phone numbers or codes go in any field; the page builds its own calendar and search links from the fields.
 

@@ -1,7 +1,12 @@
 #!/usr/bin/env bash
-# Rebuild index.html from src/page.html + src/input.css (Tailwind v4, coss ui theme).
+# Rebuild the page from src/page.html + src/input.css (Tailwind v4, coss ui theme).
+# Writes two files beside src/:
+#   index.html     a full HTML document (doctype, charset, mobile viewport) for the
+#                  website (Netlify, berkeleytalks.com)
+#   artifact.html  the same page without the document wrapper, for the claude.ai
+#                  artifact, which adds its own
 # Only needed when the page's look or code changes. The daily data refresh does
-# not run this: it republishes the built index.html with a new talks.json.
+# not run this: it only replaces talks.json.
 #
 # Usage: bash tools/build.sh [path-to-a-dir-with-node_modules/tailwindcss-cli]
 set -euo pipefail
@@ -15,13 +20,17 @@ OUT_CSS="$(mktemp)"
 # Tailwind resolves @import "tailwindcss" from node_modules, so build in a copy beside it.
 mkdir -p "$TW_DIR/src" && cp "$SITE/src/input.css" "$SITE/src/page.html" "$TW_DIR/src/"
 (cd "$TW_DIR" && node_modules/.bin/tailwindcss -i src/input.css -o "$OUT_CSS" --minify)
-python3 -I - "$SITE/src/page.html" "$OUT_CSS" "$SITE/index.html" <<'PY'
-import sys
-page, css, out = sys.argv[1:4]
+python3 -I - "$SITE/src/page.html" "$OUT_CSS" "$SITE" <<'PY'
+import sys, os
+page, css, site = sys.argv[1:4]
 html = open(page, encoding="utf-8").read()
 style = open(css, encoding="utf-8").read().replace("</style", "<\\/style")
 assert "/*__CSS__*/" in html, "placeholder missing"
-open(out, "w", encoding="utf-8").write(html.replace("/*__CSS__*/", style, 1))
-print(f"built {out}: {len(html)//1024} KB markup + {len(style)//1024} KB css")
+body = html.replace("/*__CSS__*/", style, 1)
+doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
+       '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n') + body + "\n</html>\n"
+open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
+open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
+print(f"built index.html and artifact.html: {len(html)//1024} KB markup + {len(style)//1024} KB css")
 PY
 rm -f "$OUT_CSS"

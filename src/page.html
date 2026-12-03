@@ -39,20 +39,20 @@
     <!-- Hero -->
     <section class="relative overflow-hidden border-b">
       <div class="pointer-events-none absolute inset-0 [background-image:linear-gradient(var(--grid)_1px,transparent_1px),linear-gradient(90deg,var(--grid)_1px,transparent_1px)] [background-size:24px_24px] [mask-image:linear-gradient(to_bottom,black,transparent_92%)]" aria-hidden="true"></div>
-      <div class="gutter relative mx-auto grid max-w-5xl items-end gap-8 pt-10 pb-8 sm:pt-16 md:grid-cols-[1fr_220px] md:pb-12">
+      <div class="gutter relative mx-auto grid max-w-5xl items-end gap-8 pt-6 pb-6 sm:pt-16 sm:pb-8 md:grid-cols-[1fr_220px] md:pb-12">
         <div class="min-w-0">
-          <p id="eyebrow" class="mb-5 inline-flex items-center rounded-full border bg-background/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">Loading talks…</p>
-          <h1 class="font-heading text-[2.6rem] leading-[0.98] tracking-tight text-balance sm:text-6xl">
+          <p id="eyebrow" class="mb-3 inline-flex items-center rounded-full border bg-background/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">Loading talks…</p>
+          <h1 class="font-heading text-[2.15rem] leading-[1.02] tracking-tight text-balance sm:mt-2 sm:text-6xl sm:leading-[0.98]">
             Every public talk<br class="hidden sm:inline"> at Berkeley.
           </h1>
-          <p class="mt-4 max-w-[46ch] text-base text-muted-foreground text-pretty sm:text-lg">
+          <p class="mt-3 max-w-[46ch] text-[15px] text-muted-foreground text-pretty sm:mt-4 sm:text-lg">
             Lectures, seminars and colloquia from across campus, gathered on one page and refreshed every morning.
           </p>
-          <div class="mt-8 max-w-md">
+          <div class="mt-6 max-w-md sm:mt-8">
             <div class="mb-2 flex items-baseline justify-between gap-3 text-xs text-muted-foreground">
               <span>Next two weeks</span><span id="stripNote" class="font-mono tabular-nums"></span>
             </div>
-            <div id="strip" class="grid h-24 grid-cols-14 gap-1" role="group" aria-label="Talks per day, next two weeks"></div>
+            <div id="strip" class="grid h-16 grid-cols-14 gap-1 sm:h-24" role="group" aria-label="Talks per day, next two weeks"></div>
           </div>
         </div>
         <!-- Drafting-style Sather Tower; its clock shows the time in Berkeley. -->
@@ -145,7 +145,8 @@
       </button>
     </div>
     <div class="overflow-y-auto px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))]">
-      <h2 id="sTitle" class="mt-3 font-heading text-2xl leading-tight tracking-tight text-balance"></h2>
+      <div id="sCover" class="mt-4"></div>
+      <h2 id="sTitle" class="mt-4 font-heading text-2xl leading-tight tracking-tight text-balance"></h2>
       <dl id="sFacts" class="mt-5 divide-y rounded-xl border text-sm"></dl>
       <div class="mt-5 grid gap-2">
         <a id="sCal" target="_blank" rel="noopener noreferrer" class="relative inline-flex h-10 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary bg-primary px-[calc(--spacing(3.5)-1px)] text-base font-medium text-primary-foreground shadow-xs shadow-primary/24 outline-none inset-shadow-[0_1px_rgb(255_255_255/0.14)] hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background active:shadow-none sm:h-9 sm:text-sm">
@@ -205,6 +206,41 @@
   var REG_TEXT = { required: "Registration or RSVP required on the host's page", application: "Application required on the host's page", approval: "Host approves sign-ups", paid: "Paid ticket" };
   function typeBadge(t) { return TYPE_LABEL[t.type] ? '<span class="' + BADGE_OUTLINE + '">' + TYPE_LABEL[t.type] + "</span>" : ""; }
   function tags(t) { return (TYPE_LABEL[t.type] ? " " + typeBadge(t) : "") + (t.online ? ' <span class="' + BADGE_SKY + '">Online</span>' : "") + (REG_LABEL[t.registration] ? ' <span class="' + BADGE_WARN + '">' + REG_LABEL[t.registration] + "</span>" : "") + (t.unconfirmed ? ' <span class="' + BADGE_WARN + '">Unconfirmed</span>' : ""); }
+
+  /* ---------- covers: a picture for every talk, drawn from its subject ---------- */
+  // Each area (or event type) has a hue and a line icon; the light spot moves per talk.
+  // A talk with an "image" of the form img/<name>.webp|jpg|png shows that picture instead.
+  var ICON = {
+    atom: '<circle cx="12" cy="12" r="1.4"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>',
+    chip: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9.5 2.5V6M14.5 2.5V6M9.5 18v3.5M14.5 18v3.5M2.5 9.5H6M2.5 14.5H6M18 9.5h3.5M18 14.5h3.5"/>',
+    pulse: '<path d="M2.5 12h4l2.5-5.5 4 11 2.5-5.5h6"/>',
+    scales: '<path d="M12 3.5v17M7.5 20.5h9M5 7h14M12 3.5 12 7"/><path d="M5 7 2.5 13a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9M12 3c-2.6 2.6-3.8 5.6-3.8 9s1.2 6.4 3.8 9"/>',
+    book: '<path d="M12 7.5c-1.6-1.6-4.2-2.5-9-2.5v13c4.8 0 7.4.9 9 2.5M12 7.5c1.6-1.6 4.2-2.5 9-2.5v13c-4.8 0-7.4.9-9 2.5M12 7.5v13"/>',
+    leaf: '<path d="M5 20c0-9 5.5-15 15-15 0 9.5-6 15-15 15z"/><path d="M5 20l8-8"/>',
+    mic: '<rect x="9" y="2.5" width="6" height="11.5" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v4M8.5 21.5h7"/>',
+    code: '<path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/>',
+    bulb: '<path d="M9 18h6M10 21.5h4M12 2.5a6.5 6.5 0 0 0-3.7 11.8c.5.4.7.9.7 1.5V16h6v-.2c0-.6.2-1.1.7-1.5A6.5 6.5 0 0 0 12 2.5z"/>',
+    people: '<circle cx="9" cy="8" r="3.3"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.4"/><path d="M16.2 14.2A5 5 0 0 1 21.5 19"/>',
+    flag: '<path d="M5 21.5V3.5M5 4h12.5l-2.5 4.5 2.5 4.5H5"/>',
+    calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/>'
+  };
+  var AREA_ART = {
+    "Science & math": [255, "atom"], "Engineering & computing": [222, "chip"], "Life sciences & health": [165, "pulse"],
+    "Social science, law & business": [48, "scales"], "Global & area studies": [195, "globe"], "Humanities & arts": [340, "book"],
+    "Environment & design": [140, "leaf"], "Public forums": [22, "mic"], "Hackathons": [290, "code"], "Tech & startups": [75, "bulb"], "Other": [235, "calendar"]
+  };
+  var TYPE_ART = { hackathon: [290, "code"], meetup: [75, "people"], deadline: [10, "flag"] };
+  function hashN(s) { var h = 7; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+  function cover(t, cls, iconCls) {
+    var a = TYPE_ART[t.type] || AREA_ART[t.area] || [hashN(t.area || "") % 360, "calendar"];
+    var n = hashN(t.id || t.title);
+    var img = t.image && /^img\/[\w.-]+\.(?:webp|jpe?g|png|avif)$/i.test(t.image) ? '<img src="' + t.image + '" alt="" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover">' : "";
+    return '<span class="cover ' + cls + '" style="--h:' + a[0] + ";--x:" + (12 + n % 76) + "%;--y:" + (8 + (n >> 4) % 70) + '%" aria-hidden="true">'
+      + '<svg viewBox="0 0 24 24" class="' + (iconCls || "size-6 sm:size-5") + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICON[a[1]] + "</svg>" + img + "</span>";
+  }
+  // A picture that fails to load is dropped, leaving the drawn cover.
+  document.addEventListener("error", function (e) { var el = e.target; if (el && el.tagName === "IMG" && el.parentNode && el.parentNode.classList && el.parentNode.classList.contains("cover")) el.remove(); }, true);
 
   /* ---------- state ---------- */
   var state = { q: "", when: "all", area: "all", online: false };
@@ -274,17 +310,26 @@
   /* ---------- list ---------- */
   function row(t, now) {
     var past = t.time && !t.end_date && t.date === now.date && mins(t.time) + 90 < now.mins;
-    var timeCol = t.end_date && !t.time
+    var multi = t.end_date && !t.time;
+    var timeCol = multi
       ? '<span class="text-sm">Multi-day</span><span class="mt-0.5 block text-xs text-muted-foreground">to ' + fmtDay(t.end_date, { month: "short", day: "numeric" }) + "</span>"
       : (t.time ? '<span class="text-sm">' + timeHTML(t.time) + "</span>" : '<span class="text-sm text-muted-foreground">All day</span>');
+    var timeLine = multi ? "Until " + fmtDay(t.end_date, { month: "short", day: "numeric" }) : (t.time ? timeHTML(t.time) : "All day");
     var host = esc(hostName(t.host));
-    var meta = [t.speaker, t.location].filter(Boolean).map(esc).join('<span class="px-1.5 text-muted-foreground/50">/</span>');
-    return '<li><button type="button" data-open="' + t.id + '" class="grid w-full cursor-pointer grid-cols-[4.5rem_1fr] gap-x-3 px-4 py-3.5 text-left outline-none transition-colors hover:bg-accent focus-visible:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:grid-cols-[5.5rem_1fr_13rem] sm:gap-x-5 sm:px-5' + (past ? " opacity-80" : "") + '">'
-      + '<span class="pt-px font-mono tabular-nums">' + timeCol + "</span>"
-      + '<span class="min-w-0"><span class="block font-medium leading-snug text-pretty">' + esc(t.title) + tags(t) + "</span>"
-      + (meta ? '<span class="mt-1 block text-sm text-muted-foreground [overflow-wrap:anywhere]">' + meta + "</span>" : "")
-      + '<span class="mt-0.5 block text-sm text-muted-foreground sm:hidden">' + host + "</span></span>"
-      + '<span class="hidden pt-px text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
+    var sep = '<span class="px-1.5 text-muted-foreground/50">/</span>';
+    var meta = [t.speaker, t.location].filter(Boolean).map(esc).join(sep);
+    return '<li><button type="button" data-open="' + t.id + '" class="grid w-full cursor-pointer grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-x-3.5 px-4 py-4 text-left outline-none transition-colors hover:bg-accent focus-visible:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:grid-cols-[2.75rem_5.5rem_minmax(0,1fr)_13rem] sm:gap-x-5 sm:px-5 sm:py-3.5' + (past ? " opacity-80" : "") + '">'
+      + cover(t, "size-14 rounded-xl sm:size-11 sm:rounded-lg")
+      + '<span class="hidden pt-0.5 font-mono tabular-nums sm:block">' + timeCol + "</span>"
+      + '<span class="min-w-0">'
+      +   '<span class="mb-1 flex flex-wrap items-center gap-x-1.5 gap-y-1 sm:hidden"><span class="mr-0.5 font-mono text-[13px] font-medium tabular-nums">' + timeLine + "</span>" + tags(t) + "</span>"
+      +   '<span class="line-clamp-3 font-medium leading-snug text-pretty sm:line-clamp-none sm:pt-0.5">' + esc(t.title) + '<span class="hidden sm:inline">' + tags(t) + "</span></span>"
+      +   (t.speaker ? '<span class="mt-1 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.speaker) + "</span>" : "")
+      +   (t.location ? '<span class="mt-0.5 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.location) + "</span>" : "")
+      +   (meta ? '<span class="mt-1 hidden text-sm text-muted-foreground [overflow-wrap:anywhere] sm:block">' + meta + "</span>" : "")
+      +   '<span class="mt-1 block truncate text-xs text-muted-foreground/90 sm:hidden">' + host + "</span>"
+      + "</span>"
+      + '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
       + "</button></li>";
   }
   // Where the "now" line goes in today's list: before the first talk that hasn't started.
@@ -344,8 +389,8 @@
       var items = groups[day];
       var rel = day === now.date ? "Today" : day === addDays(now.date, 1) ? "Tomorrow" : "";
       var rows = items.map(function (t) { return row(t, now); });
-      html += '<section id="d-' + day + '" class="scroll-mt-20 pt-9 lg:scroll-mt-36" aria-label="' + fmtDay(day, { weekday: "long", month: "long", day: "numeric" }) + '">'
-        + '<div class="mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 px-1"><h2 class="font-heading text-2xl tracking-tight">' + fmtDay(day, { weekday: "long" }) + "</h2>"
+      html += '<section id="d-' + day + '" class="scroll-mt-14 pt-5 sm:pt-7 lg:scroll-mt-36 lg:pt-9" aria-label="' + fmtDay(day, { weekday: "long", month: "long", day: "numeric" }) + '">'
+        + '<div class="sticky top-[calc(env(safe-area-inset-top,0px)+3.5rem+1px)] z-10 -mx-4 mb-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 bg-background/90 px-5 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-7 lg:static lg:mx-0 lg:mb-3 lg:bg-transparent lg:px-1 lg:py-0 lg:backdrop-blur-none"><h2 class="font-heading text-xl tracking-tight sm:text-2xl">' + fmtDay(day, { weekday: "long" }) + "</h2>"
         + '<span class="font-mono text-sm text-muted-foreground">' + fmtDay(day, { month: "short", day: "numeric" }) + "</span>"
         + (rel ? '<span class="' + BADGE_SKY + '">' + rel + "</span>" : "")
         + '<span class="ml-auto text-xs text-muted-foreground tabular-nums">' + items.length + (items.length === 1 ? " talk" : " talks") + "</span></div>"
@@ -380,6 +425,7 @@
     var t = byId[id]; if (!t) return;
     current = t;
     $("sKicker").innerHTML = '<span class="' + BADGE_OUTLINE + '">' + esc(t.area) + "</span>" + typeBadge(t) + (t.online ? '<span class="' + BADGE_SKY + '">Online option</span>' : "") + (t.unconfirmed ? '<span class="' + BADGE_WARN + '">Date unconfirmed</span>' : "");
+    $("sCover").innerHTML = cover(t, "h-28 w-full rounded-xl sm:h-32", "size-11");
     $("sTitle").textContent = t.title;
     var when = esc(whenText(t, true)) + (t.time && /:10$/.test(t.time) ? ' <span class="text-muted-foreground">· <span class="text-sky">Berkeley Time</span></span>' : "");
     var facts = [["When", when], ["Speaker", t.speaker && esc(t.speaker)], ["Where", t.location && esc(t.location)], ["Host", esc(hostName(t.host))], ["Sign-up", REG_TEXT[t.registration]], ["Listed on", t.via && esc(t.via)]];
