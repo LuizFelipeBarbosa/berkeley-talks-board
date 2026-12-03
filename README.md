@@ -1,0 +1,49 @@
+# Berkeley Talks Board
+
+Every upcoming public talk at UC Berkeley on one page: lectures, seminars and colloquia gathered from department, center and museum calendars and refreshed every morning.
+
+An independent list, not affiliated with UC Berkeley. Rooms and times change, so check the host's page before you go.
+
+## What's here
+
+- `index.html`: the page, already built (CSS inlined). It loads `talks.json` from beside itself and does the grouping, filtering and hiding of past talks in the browser, in Pacific time.
+- `talks.json`: the data. A daily refresh only changes this file.
+- `src/page.html`, `src/input.css`: the page's source, styled with [coss ui](https://coss.com/ui) tokens and recipes on Tailwind CSS v4.
+- `tools/build.sh`: rebuilds `index.html` from `src/`.
+- `tools/md_to_json.py`: turns a Markdown table of talks into `talks.json`.
+- `netlify.toml`: Netlify serves the repo root as is, with no build step.
+
+## talks.json
+
+```json
+{
+  "generated": "2026-12-02",
+  "timezone": "America/Los_Angeles",
+  "count": 191,
+  "talks": [
+    {
+      "id": "89f2bb017f",
+      "title": "Workshop: ...",
+      "date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "time": "16:10",
+      "speaker": "Name (Affiliation)",
+      "location": "120 Latimer Hall",
+      "online": false,
+      "host": "College of Chemistry",
+      "area": "Science & math",
+      "unconfirmed": false
+    }
+  ]
+}
+```
+
+`date` is the first day (Pacific), `end_date` the last day of a multi-day event or `null`, `time` a 24-hour start time or `null`. `id` is the first 10 hex digits of `sha1("date|time|title")`. No links, emails, phone numbers or codes go in any field; the page builds its own calendar and search links from the fields.
+
+## Updating the list
+
+Replace `talks.json`, commit and push to `main`. Netlify publishes the new list within a minute or so.
+
+## Changing the page
+
+Edit `src/`, run `bash tools/build.sh`, commit the rebuilt `index.html`.

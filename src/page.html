@@ -1,0 +1,480 @@
+<title>Berkeley Talks Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Every upcoming public talk at UC Berkeley on one page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>/*__CSS__*/</style>
+<script>
+  // Apply a saved theme choice before paint.
+  try { var th = localStorage.getItem("btb-theme"); if (th === "light" || th === "dark") document.documentElement.setAttribute("data-theme", th); } catch (e) {}
+</script>
+
+<div class="isolate relative flex min-h-svh flex-col">
+  <!-- Top bar. The tower in the logo is a working clock set to Berkeley time. -->
+  <header class="sticky top-[env(safe-area-inset-top,0px)] z-30 border-b bg-background/80 backdrop-blur-md">
+    <div class="gutter mx-auto flex h-14 max-w-5xl items-center gap-3">
+      <a href="#top" data-top class="-ml-1 flex items-center gap-2 rounded-md px-1 py-0.5 font-heading text-[1.3rem] leading-none tracking-tight outline-none focus-visible:ring-2 focus-visible:ring-ring" aria-label="Berkeley Talks, back to top">
+        <svg viewBox="0 0 24 40" class="h-8 w-auto shrink-0 overflow-visible" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 1v3M7 13 12 4l5 9M5.5 13h13M7 13v26M17 13v26M4 39h16"/>
+          <circle cx="12" cy="19.5" r="4.2"/>
+          <g stroke="var(--sky)" stroke-width="1.6" stroke-linecap="round">
+            <path data-hand="h" data-c="12 19.5" d="M12 19.5v-2.2"/>
+            <path data-hand="m" data-c="12 19.5" d="M12 19.5v-3.3"/>
+          </g>
+          <path d="M10 26v9M14 26v9" opacity=".45"/>
+        </svg>
+        <span>Berkeley <span class="text-muted-foreground">Talks</span></span>
+      </a>
+      <div class="ml-auto flex items-center gap-1.5">
+        <span class="sr-only" id="clock"></span>
+        <button id="themeBtn" type="button" aria-label="Use dark theme" class="relative inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-transparent text-foreground outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background sm:size-8">
+          <svg class="size-4.5 opacity-80 sm:size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 outline-none" id="top" tabindex="-1">
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b">
+      <div class="pointer-events-none absolute inset-0 [background-image:linear-gradient(var(--grid)_1px,transparent_1px),linear-gradient(90deg,var(--grid)_1px,transparent_1px)] [background-size:24px_24px] [mask-image:linear-gradient(to_bottom,black,transparent_92%)]" aria-hidden="true"></div>
+      <div class="gutter relative mx-auto grid max-w-5xl items-end gap-8 pt-10 pb-8 sm:pt-16 md:grid-cols-[1fr_220px] md:pb-12">
+        <div class="min-w-0">
+          <p id="eyebrow" class="mb-5 inline-flex items-center rounded-full border bg-background/60 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur">Loading talks…</p>
+          <h1 class="font-heading text-[2.6rem] leading-[0.98] tracking-tight text-balance sm:text-6xl">
+            Every public talk<br class="hidden sm:inline"> at Berkeley.
+          </h1>
+          <p class="mt-4 max-w-[46ch] text-base text-muted-foreground text-pretty sm:text-lg">
+            Lectures, seminars and colloquia from across campus, gathered on one page and refreshed every morning.
+          </p>
+          <div class="mt-8 max-w-md">
+            <div class="mb-2 flex items-baseline justify-between gap-3 text-xs text-muted-foreground">
+              <span>Next two weeks</span><span id="stripNote" class="font-mono tabular-nums"></span>
+            </div>
+            <div id="strip" class="grid h-24 grid-cols-14 gap-1" role="group" aria-label="Talks per day, next two weeks"></div>
+          </div>
+        </div>
+        <!-- Drafting-style Sather Tower; its clock shows the time in Berkeley. -->
+        <figure class="relative mx-auto hidden w-[200px] text-foreground md:block" aria-hidden="true">
+          <svg viewBox="0 0 240 440" class="h-auto w-full overflow-visible" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round">
+            <g opacity=".22" stroke-dasharray="2 4"><path d="M120 0v440"/><path d="M0 198h240"/></g>
+            <g opacity=".75">
+              <path d="M120 6v18"/>
+              <rect x="114" y="24" width="12" height="16"/>
+              <path d="M90 108 120 40l30 68"/>
+              <path d="M84 108h72M82 114h76"/>
+              <path d="M84 108l-4-10 6 0zM156 108l4-10-6 0z"/>
+              <rect x="88" y="114" width="64" height="56"/>
+              <path d="M95 164v-30a7 7 0 0 1 14 0v30M113 164v-30a7 7 0 0 1 14 0v30M131 164v-30a7 7 0 0 1 14 0v30"/>
+              <path d="M82 170h76M84 175h72"/>
+              <rect x="92" y="175" width="56" height="245"/>
+              <circle cx="120" cy="198" r="15"/>
+              <path d="M108 236v60M120 236v60M132 236v60M108 316v80M120 316v80M132 316v80" opacity=".55"/>
+              <path d="M86 420h68"/>
+            </g>
+            <g stroke="var(--sky)" stroke-width="1.6" stroke-linecap="round">
+              <path data-hand="h" data-c="120 198" d="M120 198v-8"/>
+              <path data-hand="m" data-c="120 198" d="M120 198v-12"/>
+            </g>
+            <circle cx="120" cy="198" r="1.6" fill="var(--sky)" stroke="none"/>
+            <path d="M14 420h212" opacity=".5"/>
+            <g opacity=".45">
+              <path d="M204 6v414M199 6h10M199 420h10"/>
+              <path d="M30 405v10M25 410h10M222 60v10M217 65h10"/>
+            </g>
+            <text x="214" y="216" fill="currentColor" fill-opacity=".55" stroke="none" font-family="Geist Mono, monospace" font-size="10" transform="rotate(90 214 216)" text-anchor="middle">307 ft · Sather Tower</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Controls: sticky on wide screens; on phones only the header stays put. -->
+    <div class="relative z-20 border-b bg-background/85 backdrop-blur-md lg:sticky lg:top-[calc(env(safe-area-inset-top,0px)+3.5rem+1px)]">
+      <div class="gutter mx-auto flex max-w-5xl flex-wrap items-center gap-2 py-3">
+        <label for="q" class="relative inline-flex w-full min-w-0 items-center rounded-lg border border-input bg-background bg-clip-padding text-base shadow-xs/5 ring-ring/24 transition-shadow before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] not-has-focus-visible:before:shadow-[0_1px_--theme(--color-black/4%)] has-focus-visible:border-ring has-focus-visible:ring-[3px] sm:w-72 sm:text-sm dark:bg-input/32 dark:not-has-focus-visible:before:shadow-[0_-1px_--theme(--color-white/6%)]">
+          <svg class="pointer-events-none ml-3 size-4 shrink-0 text-muted-foreground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search talks, people, rooms" aria-label="Search talks" class="h-9 w-full min-w-0 rounded-[inherit] bg-transparent px-2.5 leading-9 outline-none placeholder:text-muted-foreground sm:h-8 sm:leading-8 [&::-webkit-search-cancel-button]:hidden">
+          <kbd class="pointer-events-none mr-2 hidden h-5 min-w-5 items-center justify-center rounded-sm bg-muted px-1 font-sans text-xs font-medium text-muted-foreground select-none sm:inline-flex">/</kbd>
+        </label>
+
+        <div id="when" role="group" aria-label="When" class="inline-flex items-center gap-0.5 rounded-lg bg-muted p-0.5">
+          <button type="button" data-when="today" aria-pressed="false" class="seg">Today</button>
+          <button type="button" data-when="week" aria-pressed="false" class="seg">This week</button>
+          <button type="button" data-when="all" aria-pressed="false" class="seg">All</button>
+        </div>
+
+        <button id="online" type="button" role="switch" aria-checked="false" class="group ml-auto inline-flex h-9 cursor-pointer items-center gap-2 rounded-lg px-1 text-base font-medium outline-none focus-visible:ring-2 focus-visible:ring-ring sm:ml-0 sm:h-8 sm:text-sm">
+          <span class="inline-flex h-[calc(var(--thumb-size)+2px)] w-[calc(var(--thumb-size)*2-2px)] shrink-0 items-center rounded-full bg-input p-px inset-shadow-[0_1px_--theme(--color-black/4%)] transition-[background-color] duration-200 [--thumb-size:--spacing(5)] group-aria-checked:bg-sky sm:[--thumb-size:--spacing(4)]">
+            <span class="size-(--thumb-size) rounded-full bg-background shadow-sm transition-transform duration-200 group-aria-checked:translate-x-[calc(var(--thumb-size)-4px)]"></span>
+          </span>
+          Online
+        </button>
+
+        <label for="area" class="relative inline-flex min-w-0 basis-full items-center rounded-lg border border-input bg-popover bg-clip-padding text-base shadow-xs/5 ring-ring/24 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-focus-visible:border-ring has-focus-visible:ring-[3px] sm:basis-auto sm:text-sm dark:bg-input/32 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]">
+          <select id="area" aria-label="Area" class="h-9 w-full min-w-0 cursor-pointer appearance-none rounded-[inherit] bg-transparent pr-8 pl-3 outline-none sm:h-8 sm:w-60"><option value="all">All areas</option></select>
+          <svg class="pointer-events-none absolute right-2.5 size-4 text-muted-foreground opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m7 15 5 5 5-5M7 9l5-5 5 5"/></svg>
+        </label>
+
+        <span id="count" class="sr-only text-sm text-muted-foreground tabular-nums sm:not-sr-only sm:ml-auto" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div id="list" class="gutter mx-auto max-w-5xl pb-16"></div>
+  </main>
+
+  <footer class="border-t">
+    <div class="gutter mx-auto grid max-w-5xl gap-3 py-8 text-sm text-muted-foreground sm:grid-cols-[1fr_auto]">
+      <div class="max-w-[62ch] space-y-2">
+        <p>Times are Pacific. A blue <span class="font-mono text-sky">:10</span> is Berkeley Time: the talk starts ten minutes after the hour, as campus custom goes.</p>
+        <p>An independent list gathered from department, center and museum calendars, plus event sites like Luma for hackathons and tech events around the Bay Area. Not affiliated with UC Berkeley. Rooms and times change, so check the host's page before you go.</p>
+      </div>
+      <p id="stamp" class="font-mono text-xs sm:text-right"></p>
+    </div>
+  </footer>
+</div>
+
+<!-- Talk detail: a sheet from the right on wide screens, a drawer from the bottom on phones -->
+<dialog id="sheet" class="sheet fixed inset-0 h-full w-full" aria-labelledby="sTitle">
+  <div class="sheet-panel absolute inset-x-0 bottom-0 flex max-h-[88svh] flex-col overflow-hidden rounded-t-2xl border bg-popover text-popover-foreground shadow-lg/5 md:inset-y-0 md:right-0 md:left-auto md:max-h-none md:w-[440px] md:rounded-none md:rounded-l-2xl">
+    <div class="flex items-start gap-3 px-5 pt-5 md:pt-6">
+      <div id="sKicker" class="flex min-w-0 flex-wrap gap-1.5"></div>
+      <button id="sClose" type="button" aria-label="Close" class="relative -mt-1 -mr-2 ml-auto inline-flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-transparent outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring sm:size-8">
+        <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="overflow-y-auto px-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))]">
+      <h2 id="sTitle" class="mt-3 font-heading text-2xl leading-tight tracking-tight text-balance"></h2>
+      <dl id="sFacts" class="mt-5 divide-y rounded-xl border text-sm"></dl>
+      <div class="mt-5 grid gap-2">
+        <a id="sCal" target="_blank" rel="noopener noreferrer" class="relative inline-flex h-10 shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary bg-primary px-[calc(--spacing(3.5)-1px)] text-base font-medium text-primary-foreground shadow-xs shadow-primary/24 outline-none inset-shadow-[0_1px_rgb(255_255_255/0.14)] hover:bg-primary/90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background active:shadow-none sm:h-9 sm:text-sm">
+          <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M12 14v4M10 16h4"/></svg>
+          Add to Google Calendar
+        </a>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="sShare" type="button" class="btn-outline">
+            <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+            <span id="sShareLabel">Share</span>
+          </button>
+          <a id="sFind" target="_blank" rel="noopener noreferrer" class="btn-outline">
+            <svg class="size-4 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            Event page
+          </a>
+        </div>
+        <textarea id="sCopy" readonly hidden rows="4" aria-label="Talk details to copy" class="mt-1 w-full resize-none rounded-lg border border-input bg-muted px-3 py-2 font-mono text-xs leading-relaxed outline-none focus-visible:ring-2 focus-visible:ring-ring"></textarea>
+      </div>
+      <p class="mt-4 text-xs text-muted-foreground">Details come from the host's listing. Check their page before you go.</p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+  var TZ = "America/Los_Angeles";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+
+  /* ---------- time helpers (all in Pacific) ---------- */
+  function nowPT() {
+    var p = {};
+    new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" })
+      .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+    return { date: p.year + "-" + p.month + "-" + p.day, mins: +p.hour * 60 + +p.minute, h: +p.hour, m: +p.minute, s: +p.second };
+  }
+  function addDays(iso, n) { var d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function fmtDay(iso, opts) { return new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", Object.assign({ timeZone: "UTC" }, opts)); }
+  function fmtTime(t) { if (!t) return null; var a = t.split(":").map(Number), h = a[0] % 12 || 12; return h + ":" + String(a[1]).padStart(2, "0") + (a[0] < 12 ? " AM" : " PM"); }
+  // Same, with Berkeley Time's ":10" in blue.
+  function timeHTML(t) {
+    var s = fmtTime(t); if (!/:10$/.test(t)) return s;
+    return s.replace(":10", '<span class="text-sky" title="Berkeley Time: ten past the hour">:10</span>');
+  }
+  function mins(t) { var a = t.split(":").map(Number); return a[0] * 60 + a[1]; }
+  function hostName(h) { return /^unconfirmed/i.test(h) ? "Third-party listing" : h.replace(/\s*\([^)]*\)/g, "").trim(); }
+
+  /* ---------- coss ui class recipes ---------- */
+  var BADGE = "inline-block h-5.5 max-w-full truncate rounded-sm border px-[calc(--spacing(1.5)-1px)] align-middle text-xs leading-[calc(--spacing(5.5)-2px)] font-medium whitespace-nowrap sm:h-5 sm:leading-[calc(--spacing(5)-2px)]";
+  var BADGE_OUTLINE = BADGE + " border-border bg-transparent text-muted-foreground dark:bg-input/32";
+  var BADGE_WARN = BADGE + " border-dashed border-input bg-transparent text-muted-foreground";
+  var BADGE_SKY = BADGE + " border-transparent bg-sky-soft text-sky";
+  var FRAME = "relative overflow-hidden rounded-2xl border bg-card bg-clip-padding text-card-foreground shadow-xs/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/8%)]";
+  var TYPE_LABEL = { hackathon: "Hackathon", meetup: "Meetup", workshop: "Workshop", "demo day": "Demo day", conference: "Conference", deadline: "Deadline", competition: "Competition" };
+  var REG_LABEL = { required: "Register", application: "Apply", approval: "Approval", paid: "Paid" };
+  var REG_TEXT = { required: "Registration or RSVP required on the host's page", application: "Application required on the host's page", approval: "Host approves sign-ups", paid: "Paid ticket" };
+  function typeBadge(t) { return TYPE_LABEL[t.type] ? '<span class="' + BADGE_OUTLINE + '">' + TYPE_LABEL[t.type] + "</span>" : ""; }
+  function tags(t) { return (TYPE_LABEL[t.type] ? " " + typeBadge(t) : "") + (t.online ? ' <span class="' + BADGE_SKY + '">Online</span>' : "") + (REG_LABEL[t.registration] ? ' <span class="' + BADGE_WARN + '">' + REG_LABEL[t.registration] + "</span>" : "") + (t.unconfirmed ? ' <span class="' + BADGE_WARN + '">Unconfirmed</span>' : ""); }
+
+  /* ---------- state ---------- */
+  var state = { q: "", when: "all", area: "all", online: false };
+  try { var sv = JSON.parse(localStorage.getItem("btb-filters2") || "null"); if (sv) { state.when = sv.when || "all"; state.area = sv.area || "all"; state.online = !!sv.online; } } catch (e) {}
+  function save() { try { localStorage.setItem("btb-filters2", JSON.stringify({ when: state.when, area: state.area, online: state.online })); } catch (e) {} }
+
+  var all = [], byId = {}, areas = [], nowIdx = -1, lastDate = "", lastMin = -1;
+
+  function upcoming(now) {
+    return all.filter(function (t) { return (t.end_date || t.date) >= now.date; })
+      .map(function (t) { return Object.assign({}, t, { show: t.date < now.date ? now.date : t.date }); });
+  }
+
+  /* ---------- clock ---------- */
+  function tick() {
+    var n = nowPT();
+    $("clock").textContent = fmtTime(String(n.h).padStart(2, "0") + ":" + String(n.m).padStart(2, "0"));
+    var hDeg = (n.h % 12) * 30 + n.m * 0.5, mDeg = n.m * 6 + n.s * 0.1;
+    document.querySelectorAll("[data-hand]").forEach(function (el) {
+      el.setAttribute("transform", "rotate(" + (el.getAttribute("data-hand") === "h" ? hDeg : mDeg) + " " + el.getAttribute("data-c") + ")");
+    });
+    if (!all.length) return;
+    if (n.date !== lastDate) { renderHero(n); render(); return; }
+    var lbl = $("nowLabel"); if (lbl) lbl.textContent = $("clock").textContent;
+    if (n.mins !== lastMin) { lastMin = n.mins; var ni = todayNowIndex(n); if (ni !== nowIdx) { nowIdx = ni; placeNowLine(ni); } }
+  }
+
+  /* ---------- hero: eyebrow + two-week strip ---------- */
+  function renderHero(now) {
+    lastDate = now.date;
+    var up = upcoming(now);
+    var today = up.filter(function (t) { return t.show === now.date; }).length;
+    var week = up.filter(function (t) { return t.show <= addDays(now.date, 6); }).length;
+    $("eyebrow").textContent = fmtDay(now.date, { weekday: "long", month: "short", day: "numeric" }) + " · " + (today ? today + " today, " : "") + week + " this week";
+    var days = [], max = 1;
+    for (var i = 0; i < 14; i++) {
+      var d = addDays(now.date, i), c = up.filter(function (t) { return t.show === d; }).length;
+      days.push([d, c]); if (c > max) max = c;
+    }
+    var busy = days.reduce(function (a, b) { return b[1] > a[1] ? b : a; });
+    $("stripNote").textContent = busy[1] ? "Busiest: " + fmtDay(busy[0], { weekday: "short", month: "short", day: "numeric" }) + " (" + busy[1] + ")" : "";
+    $("strip").innerHTML = days.map(function (x, i) {
+      var d = x[0], c = x[1], dow = new Date(d + "T12:00:00Z").getUTCDay(), wknd = dow === 0 || dow === 6;
+      var h = c ? Math.max(8, Math.round(c / max * 100)) : 0;
+      var label = fmtDay(d, { weekday: "long", month: "short", day: "numeric" }) + ": " + (c ? c + (c === 1 ? " talk" : " talks") : "no talks");
+      return '<button type="button" data-day="' + d + '"' + (c ? "" : " disabled") + ' aria-label="' + label + '" title="' + label + '" class="group flex min-w-0 cursor-pointer flex-col items-center gap-1.5 rounded-md outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:cursor-default">'
+        + '<span class="relative w-full flex-1"><span class="absolute inset-x-0 bottom-0 rounded-[3px] transition-colors ' + (i === 0 ? "bg-sky" : wknd ? "bg-foreground/10 group-hover:bg-foreground/30" : "bg-foreground/20 group-hover:bg-foreground/45") + '" style="height:' + (c ? h + "%" : "1px") + '"></span></span>'
+        + '<span class="font-mono text-[10px] leading-none ' + (i === 0 ? "text-sky" : "text-muted-foreground") + '">' + +d.slice(8) + "</span></button>";
+    }).join("");
+  }
+
+  /* ---------- controls (built once, updated in place so focus stays put) ---------- */
+  function syncControls(base) {
+    document.querySelectorAll("[data-when]").forEach(function (b) {
+      var on = b.getAttribute("data-when") === state.when;
+      b.setAttribute("aria-pressed", String(on));
+      if (on) b.setAttribute("data-pressed", ""); else b.removeAttribute("data-pressed");
+    });
+    var counts = {}; base.forEach(function (t) { counts[t.area] = (counts[t.area] || 0) + 1; });
+    Array.prototype.forEach.call($("area").options, function (o) {
+      o.textContent = o.value === "all" ? "All areas (" + base.length + ")" : o.value + " (" + (counts[o.value] || 0) + ")";
+    });
+    $("area").value = state.area;
+    $("online").setAttribute("aria-checked", String(state.online));
+  }
+
+  /* ---------- list ---------- */
+  function row(t, now) {
+    var past = t.time && !t.end_date && t.date === now.date && mins(t.time) + 90 < now.mins;
+    var timeCol = t.end_date && !t.time
+      ? '<span class="text-sm">Multi-day</span><span class="mt-0.5 block text-xs text-muted-foreground">to ' + fmtDay(t.end_date, { month: "short", day: "numeric" }) + "</span>"
+      : (t.time ? '<span class="text-sm">' + timeHTML(t.time) + "</span>" : '<span class="text-sm text-muted-foreground">All day</span>');
+    var host = esc(hostName(t.host));
+    var meta = [t.speaker, t.location].filter(Boolean).map(esc).join('<span class="px-1.5 text-muted-foreground/50">/</span>');
+    return '<li><button type="button" data-open="' + t.id + '" class="grid w-full cursor-pointer grid-cols-[4.5rem_1fr] gap-x-3 px-4 py-3.5 text-left outline-none transition-colors hover:bg-accent focus-visible:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:grid-cols-[5.5rem_1fr_13rem] sm:gap-x-5 sm:px-5' + (past ? " opacity-80" : "") + '">'
+      + '<span class="pt-px font-mono tabular-nums">' + timeCol + "</span>"
+      + '<span class="min-w-0"><span class="block font-medium leading-snug text-pretty">' + esc(t.title) + tags(t) + "</span>"
+      + (meta ? '<span class="mt-1 block text-sm text-muted-foreground [overflow-wrap:anywhere]">' + meta + "</span>" : "")
+      + '<span class="mt-0.5 block text-sm text-muted-foreground sm:hidden">' + host + "</span></span>"
+      + '<span class="hidden pt-px text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
+      + "</button></li>";
+  }
+  // Where the "now" line goes in today's list: before the first talk that hasn't started.
+  function todayNowIndex(now) {
+    var items = (lastGroups[now.date] || []);
+    for (var i = 0; i < items.length; i++) { if (items[i].time && !items[i].end_date && mins(items[i].time) >= now.mins) return i; }
+    return items.length && items.some(function (t) { return t.time && !t.end_date; }) ? items.length : -1;
+  }
+  var lastGroups = {};
+  // The pill sits on the line, or just inside the card when the line is at its top or bottom edge.
+  function pillPos(i, n) { return i === 0 ? "top-1.5" : i >= n ? "-top-6.5" : "-top-2.5"; }
+  function nowLineEl(i, n) {
+    var li = document.createElement("li");
+    li.id = "nowLi"; li.setAttribute("aria-hidden", "true"); li.className = "relative h-0 border-0";
+    li.innerHTML = '<span class="now-pulse absolute inset-x-0 -top-px h-0.5 bg-sky"></span><span id="nowLabel" class="absolute left-3 rounded-full bg-sky px-1.5 font-mono text-[10px] leading-5 font-medium text-on-sky tabular-nums ' + pillPos(i, n) + '">' + $("clock").textContent + "</span>";
+    return li;
+  }
+  // Put the line in today's card at position i (among the talk rows), without rebuilding the list.
+  function placeNowLine(i) {
+    var old = $("nowLi"); if (old) old.remove();
+    var ul = $("todayList"); if (!ul || i < 0) return;
+    var rows = Array.prototype.filter.call(ul.children, function (c) { return c.id !== "nowLi"; });
+    ul.insertBefore(nowLineEl(i, rows.length), rows[i] || null);
+  }
+
+  function render() {
+    var now = nowPT();
+    var q = state.q.trim().toLowerCase();
+    var up = upcoming(now);
+    var weekEnd = addDays(now.date, 6);
+    var base = up.filter(function (t) {
+      if (state.when === "today" && t.show !== now.date) return false;
+      if (state.when === "week" && t.show > weekEnd) return false;
+      if (state.online && !t.online) return false;
+      if (q && ![t.title, t.speaker, t.host, t.location, t.area, t.type, t.via].some(function (v) { return v && v.toLowerCase().indexOf(q) !== -1; })) return false;
+      return true;
+    });
+    var shown = base.filter(function (t) { return state.area === "all" || t.area === state.area; });
+    syncControls(base);
+    $("count").textContent = shown.length + (shown.length === 1 ? " talk" : " talks");
+
+    if (!shown.length) {
+      lastGroups = {}; nowIdx = -1;
+      $("list").innerHTML = '<div class="mx-auto flex max-w-sm flex-col items-center py-20 text-center"><div class="mb-4 flex size-11 items-center justify-center rounded-xl border bg-card shadow-xs/5"><svg class="size-5 text-muted-foreground" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>'
+        + '<h3 class="font-heading text-xl">No talks match</h3><p class="mt-1 text-sm text-muted-foreground">' + (up.length ? "Try another day or area, or clear the search." : "Nothing is listed right now. The list refreshes every morning.") + "</p>"
+        + (up.length ? '<button type="button" data-reset class="btn-outline mt-5 w-auto">Clear filters</button>' : "") + "</div>";
+      return;
+    }
+    var groups = {}, order = [];
+    shown.forEach(function (t) { if (!groups[t.show]) { groups[t.show] = []; order.push(t.show); } groups[t.show].push(t); });
+    order.sort();
+    order.forEach(function (day) { groups[day].sort(function (a, b) { return (a.time || "00:00").localeCompare(b.time || "00:00") || a.title.localeCompare(b.title); }); });
+    lastGroups = groups;
+    nowIdx = todayNowIndex(now);
+    var html = "";
+    order.forEach(function (day) {
+      var items = groups[day];
+      var rel = day === now.date ? "Today" : day === addDays(now.date, 1) ? "Tomorrow" : "";
+      var rows = items.map(function (t) { return row(t, now); });
+      html += '<section id="d-' + day + '" class="scroll-mt-20 pt-9 lg:scroll-mt-36" aria-label="' + fmtDay(day, { weekday: "long", month: "long", day: "numeric" }) + '">'
+        + '<div class="mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 px-1"><h2 class="font-heading text-2xl tracking-tight">' + fmtDay(day, { weekday: "long" }) + "</h2>"
+        + '<span class="font-mono text-sm text-muted-foreground">' + fmtDay(day, { month: "short", day: "numeric" }) + "</span>"
+        + (rel ? '<span class="' + BADGE_SKY + '">' + rel + "</span>" : "")
+        + '<span class="ml-auto text-xs text-muted-foreground tabular-nums">' + items.length + (items.length === 1 ? " talk" : " talks") + "</span></div>"
+        + '<ul' + (day === now.date ? ' id="todayList"' : "") + ' class="' + FRAME + ' divide-y">' + rows.join("") + "</ul></section>";
+    });
+    $("list").innerHTML = html;
+    placeNowLine(nowIdx);
+  }
+
+  /* ---------- detail sheet ---------- */
+  function whenText(t, long) {
+    var o = long ? { weekday: "long", month: "long", day: "numeric" } : { weekday: "short", month: "short", day: "numeric" };
+    return fmtDay(t.date, o) + (t.end_date ? " to " + fmtDay(t.end_date, { month: long ? "long" : "short", day: "numeric" }) : "") + (t.time ? ", " + fmtTime(t.time) : "");
+  }
+  function gcalUrl(t) {
+    var d = t.date.replace(/-/g, ""), dates;
+    if (!t.time) {
+      dates = d + "/" + addDays(t.end_date || t.date, 1).replace(/-/g, "");
+    } else {
+      var s = mins(t.time), e = Math.min(s + 60, 23 * 60 + 59);
+      var hm = function (x) { return String(Math.floor(x / 60)).padStart(2, "0") + String(x % 60).padStart(2, "0") + "00"; };
+      dates = d + "T" + hm(s) + "/" + (t.end_date || t.date).replace(/-/g, "") + "T" + hm(e);
+    }
+    var details = (t.speaker ? "Speaker: " + t.speaker + "\n" : "") + "Host: " + hostName(t.host) + "\n\nFrom Berkeley Talks Board. Check the host's page before you go.";
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(t.title) + "&dates=" + dates + "&ctz=" + encodeURIComponent(TZ) + (t.location ? "&location=" + encodeURIComponent(t.location) : "") + "&details=" + encodeURIComponent(details);
+  }
+  function findUrl(t) { return "https://www.google.com/search?q=" + encodeURIComponent(t.title.replace(/…$/, "") + " " + hostName(t.host) + " " + (t.via || "Berkeley")); }
+  function shareText(t) { return [t.title, whenText(t, false) + " (Pacific)", t.location, t.speaker, hostName(t.host)].filter(Boolean).join("\n"); }
+
+  var lastFocus = null, current = null;
+  function openTalk(id) {
+    var t = byId[id]; if (!t) return;
+    current = t;
+    $("sKicker").innerHTML = '<span class="' + BADGE_OUTLINE + '">' + esc(t.area) + "</span>" + typeBadge(t) + (t.online ? '<span class="' + BADGE_SKY + '">Online option</span>' : "") + (t.unconfirmed ? '<span class="' + BADGE_WARN + '">Date unconfirmed</span>' : "");
+    $("sTitle").textContent = t.title;
+    var when = esc(whenText(t, true)) + (t.time && /:10$/.test(t.time) ? ' <span class="text-muted-foreground">· <span class="text-sky">Berkeley Time</span></span>' : "");
+    var facts = [["When", when], ["Speaker", t.speaker && esc(t.speaker)], ["Where", t.location && esc(t.location)], ["Host", esc(hostName(t.host))], ["Sign-up", REG_TEXT[t.registration]], ["Listed on", t.via && esc(t.via)]];
+    $("sFacts").innerHTML = facts.filter(function (f) { return f[1]; }).map(function (f) {
+      return '<div class="grid grid-cols-[5rem_1fr] gap-3 px-3.5 py-2.5"><dt class="text-muted-foreground">' + f[0] + '</dt><dd class="min-w-0 [overflow-wrap:anywhere]">' + f[1] + "</dd></div>";
+    }).join("");
+    $("sCal").href = gcalUrl(t);
+    $("sFind").href = findUrl(t);
+    $("sCopy").hidden = true; $("sShareLabel").textContent = "Share";
+    var dlg = $("sheet");
+    if (!dlg.open) {
+      lastFocus = document.activeElement;
+      try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); }
+    }
+    try { if (location.hash !== "#t-" + id) history.replaceState(null, "", "#t-" + id); } catch (e) {}
+  }
+  function closeTalk() {
+    var dlg = $("sheet");
+    if (dlg.open) { try { dlg.close(); } catch (e) { dlg.removeAttribute("open"); } }
+  }
+  $("sheet").addEventListener("close", function () {
+    try { if (/^#t-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    if (lastFocus && lastFocus.focus && document.contains(lastFocus)) lastFocus.focus();
+  });
+  $("sheet").addEventListener("click", function (e) { if (e.target === e.currentTarget) closeTalk(); });
+  $("sClose").addEventListener("click", closeTalk);
+  window.addEventListener("hashchange", function () { var m = /^#t-([\w-]+)$/.exec(location.hash); if (m) openTalk(m[1]); });
+
+  // Share: the system share sheet where the viewer allows it, else the clipboard, else a box to copy from.
+  $("sShare").addEventListener("click", function () {
+    if (!current) return;
+    var text = shareText(current);
+    var showBox = function () { var b = $("sCopy"); b.value = text; b.hidden = false; b.focus(); b.select(); $("sShareLabel").textContent = "Copy below"; };
+    var copy = function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { $("sShareLabel").textContent = "Copied"; }, showBox);
+      } else { showBox(); }
+    };
+    if (navigator.share) {
+      navigator.share({ title: current.title, text: text }).catch(function (e) { if (!e || e.name !== "AbortError") copy(); });
+    } else { copy(); }
+  });
+
+  /* ---------- events ---------- */
+  document.addEventListener("click", function (e) {
+    var o = e.target.closest("[data-open]"); if (o) { openTalk(o.getAttribute("data-open")); return; }
+    var dd = e.target.closest("[data-day]");
+    if (dd) {
+      var day = dd.getAttribute("data-day");
+      if (!$("d-" + day)) { state.when = "all"; save(); render(); }
+      if (!$("d-" + day)) { state.area = "all"; state.online = false; state.q = ""; $("q").value = ""; save(); render(); }
+      var sec = $("d-" + day); if (sec) sec.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      return;
+    }
+    if (e.target.closest("[data-top]")) { e.preventDefault(); window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); try { $("top").focus({ preventScroll: true }); } catch (x) {} return; }
+    var w = e.target.closest("[data-when]"); if (w) { state.when = w.getAttribute("data-when"); save(); render(); return; }
+    if (e.target.closest("[data-reset]")) { state.q = ""; state.when = "all"; state.area = "all"; state.online = false; $("q").value = ""; save(); render(); }
+  });
+  $("area").addEventListener("change", function (e) { state.area = e.target.value; save(); render(); });
+  $("online").addEventListener("click", function () { state.online = !state.online; save(); render(); });
+  $("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && !/input|textarea|select/i.test((document.activeElement || {}).tagName || "")) { e.preventDefault(); $("q").focus(); }
+  });
+  function themeNow() { return document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  function themeLabel() { $("themeBtn").setAttribute("aria-label", themeNow() === "dark" ? "Use light theme" : "Use dark theme"); }
+  $("themeBtn").addEventListener("click", function () {
+    var next = themeNow() === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("btb-theme", next); } catch (e) {}
+    themeLabel();
+  });
+  themeLabel();
+
+  /* ---------- boot ---------- */
+  tick(); setInterval(tick, 1000);
+
+  fetch("talks.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (data) {
+    // Leave out anything its own listing says is closed to the public.
+    all = (data.talks || []).filter(function (t) { return t && t.title && t.date && !/closed to the public/i.test(t.host + " " + t.title); });
+    all.forEach(function (t) { byId[t.id] = t; });
+    var pref = ["Science & math", "Engineering & computing", "Life sciences & health", "Social science, law & business", "Global & area studies", "Humanities & arts", "Environment & design", "Public forums", "Hackathons", "Tech & startups", "Other"];
+    areas = Array.from(new Set(all.map(function (t) { return t.area; }))).sort(function (a, b) {
+      var ia = pref.indexOf(a), ib = pref.indexOf(b); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
+    });
+    $("area").innerHTML = '<option value="all">All areas</option>' + areas.map(function (a) { return '<option value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("");
+    if (state.area !== "all" && areas.indexOf(state.area) < 0) state.area = "all";
+    if (data.generated) $("stamp").textContent = "Updated " + fmtDay(data.generated, { month: "short", day: "numeric", year: "numeric" });
+    var now = nowPT();
+    renderHero(now);
+    render();
+    var m = /^#t-([\w-]+)$/.exec(location.hash); if (m) openTalk(m[1]);
+  }).catch(function () {
+    $("eyebrow").textContent = "Couldn't load the list";
+    $("list").innerHTML = '<div class="py-20 text-center"><h3 class="font-heading text-xl">The talk list didn\'t load</h3><p class="mt-1 text-sm text-muted-foreground">Reload the page to try again.</p></div>';
+  });
+})();
+</script>
