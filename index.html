@@ -261,22 +261,30 @@
     if (typeof v !== "string" || v.length > 800) return null;
     return /^img\/[\w.-]+\.(?:webp|jpe?g|png|avif|gif)$/i.test(v) || /^https:\/\/[a-z0-9.-]+(?::443)?\/[^\s"'<>\\]*$/i.test(v) ? v : null;
   }
-  function cover(t, cls, iconCls, contain) {
+  function cover(t, cls, iconCls) {
     var a = TYPE_ART[t.type] || AREA_ART[t.area] || [hashN(t.area || "") % 360, "calendar"];
     var n = hashN(t.id || t.title);
     var src = imgSrc(t.image);
-    // Flyers (and any picture in the sheet) show whole, over a blurred copy of themselves;
-    // photos fill the frame, weighted toward the top so heads stay in.
-    var whole = contain || !t.image_kind || t.image_kind === "event";
-    var tag = function (c) { return '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="absolute inset-0 size-full ' + c + '">'; };
-    var img = !src ? "" : whole
-      ? tag("scale-125 object-cover opacity-70 blur-lg") + tag("object-contain")
+    // Photos of people and places fill the frame, weighted toward the top so heads stay in.
+    // An event picture fills it too, unless it turns out to be a tall poster or flyer:
+    // then it shows whole over a blurred copy of itself (see the load listener below).
+    var tag = function (c, x) { return '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"' + (x || "") + ' class="absolute inset-0 size-full ' + c + '">'; };
+    var ev = !t.image_kind || t.image_kind === "event";
+    var img = !src ? "" : ev
+      ? tag("hidden scale-125 object-cover opacity-70 blur-lg", " data-back") + tag("object-cover object-[50%_30%]", " data-flyer")
       : tag("object-cover " + (t.image_kind === "speaker" ? "object-[50%_20%]" : "object-[50%_30%]"));
     return '<span class="cover ' + cls + '" style="--h:' + a[0] + ";--x:" + (12 + n % 76) + "%;--y:" + (8 + (n >> 4) % 70) + '%" aria-hidden="true">'
       + '<svg viewBox="0 0 24 24" class="' + (iconCls || "size-6 sm:size-5") + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICON[a[1]] + "</svg>" + img + "</span>";
   }
   // A picture that fails to load is dropped, leaving the drawn cover.
   document.addEventListener("error", function (e) { var el = e.target; if (el && el.tagName === "IMG" && el.parentNode && el.parentNode.classList && el.parentNode.classList.contains("cover")) el.remove(); }, true);
+  // A tall event picture is a poster or flyer: show it whole rather than slice its middle.
+  document.addEventListener("load", function (e) {
+    var el = e.target;
+    if (!el || el.tagName !== "IMG" || !el.hasAttribute("data-flyer") || el.naturalHeight < el.naturalWidth * 1.1) return;
+    el.classList.remove("object-cover", "object-[50%_30%]"); el.classList.add("object-contain");
+    var b = el.parentNode && el.parentNode.querySelector("img[data-back]"); if (b) b.classList.remove("hidden");
+  }, true);
 
   /* ---------- state ---------- */
   var state = { q: "", when: "all", area: "all", online: false };
@@ -462,7 +470,7 @@
     var t = byId[id]; if (!t) return;
     current = t;
     $("sKicker").innerHTML = '<span class="' + BADGE_OUTLINE + '">' + esc(t.area) + "</span>" + typeBadge(t) + (t.online ? '<span class="' + BADGE_SKY + '">Online option</span>' : "") + (t.unconfirmed ? '<span class="' + BADGE_WARN + '">Date unconfirmed</span>' : "");
-    $("sCover").innerHTML = cover(t, (imgSrc(t.image) ? "h-56 sm:h-64" : "h-28 sm:h-32") + " w-full rounded-xl", "size-11", true);
+    $("sCover").innerHTML = cover(t, (imgSrc(t.image) ? "h-56 sm:h-64" : "h-28 sm:h-32") + " w-full rounded-xl", "size-11");
     $("sTitle").textContent = t.title;
     var when = esc(whenText(t, true)) + (t.time && /:10$/.test(t.time) ? ' <span class="text-muted-foreground">· <span class="text-sky">Berkeley Time</span></span>' : "");
     var facts = [["When", when], ["Speaker", t.speaker && esc(t.speaker)], ["Where", t.location && esc(t.location)], ["Host", esc(hostName(t.host))], ["Sign-up", REG_TEXT[t.registration]], ["Listed on", t.via && esc(t.via)]];
