@@ -55,7 +55,7 @@ Edit `src/`, run `bash tools/build.sh`, then `python3 -I tools/seo.py .` (the bu
 
 Analytics: `index.html` loads Plausible Analytics (`data-domain="berkeleytalks.com"`), added by `tools/build.sh`. No cookies.
 
-Link previews: `og.png` (1200x630) is the picture chats and social apps show for a shared link, with `apple-touch-icon.png` and `favicon.png`. They are drawn by `tools/make_og.py` (Pillow; pass the Cal Sans .ttf from Google Fonts and an output folder), and `tools/build.sh` adds the Open Graph and Twitter card tags to `index.html`.
+Link previews: `og-2.png` (1200x630; `og.png` is the same picture under its old name) is the picture chats and social apps show for a shared link, with `apple-touch-icon.png` and `favicon.png`. They are drawn by `tools/make_og.py` (give the picture a new name whenever it changes, since chat apps keep old previews by address) (Pillow; pass the Cal Sans .ttf from Google Fonts and an output folder), and `tools/build.sh` adds the Open Graph and Twitter card tags to `index.html`.
 
 ## Search engines
 

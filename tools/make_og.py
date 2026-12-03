@@ -52,21 +52,14 @@ d.text((84 * S + bw, 42 * S), "Talks", font=fw, fill=MUTED, anchor="lm")
 fu = ImageFont.truetype(INTER_M, 22 * S)
 d.text(((W - 56) * S, 42 * S), "berkeleytalks.com", font=fu, fill=MUTED, anchor="rm")
 
-# Eyebrow pill.
-fe = ImageFont.truetype(INTER_M, 21 * S)
-txt = "Refreshed every morning"
-tw = d.textlength(txt, font=fe) / S
-x0, y0 = 72, 140
-d.rounded_rectangle([x0 * S, y0 * S, (x0 + tw + 40) * S, (y0 + 42) * S], radius=21 * S, fill=BG, outline=BORDER, width=S)
-d.ellipse([(x0 + 18) * S, (y0 + 17) * S, (x0 + 26) * S, (y0 + 25) * S], fill=SKY)
-d.text(((x0 + 34) * S, (y0 + 21) * S), txt, font=fe, fill=MUTED, anchor="lm")
-# Headline.
+# Headline, then a plain grey line under it (as on the site, no pill), then the subtitle.
 fh = ImageFont.truetype(CAL, 96 * S)
-d.text((68 * S, 212 * S), "Every public talk", font=fh, fill=FG)
-d.text((68 * S, 310 * S), "at Berkeley.", font=fh, fill=FG)
-# Subtitle.
+d.text((68 * S, 150 * S), "Every public talk", font=fh, fill=FG)
+d.text((68 * S, 248 * S), "at Berkeley.", font=fh, fill=FG)
+fe = ImageFont.truetype(INTER_M, 24 * S)
+d.text((72 * S, 382 * S), "Refreshed every morning", font=fe, fill=MUTED)
 fs = ImageFont.truetype(INTER, 29 * S)
-for i, line in enumerate(["Lectures, seminars and colloquia from across", "campus, on one page, refreshed every morning."]):
+for i, line in enumerate(["Lectures, seminars and colloquia from across", "campus, all on one page."]):
     d.text((72 * S, (448 + i * 40) * S), line, font=fs, fill=MUTED)
 
 # Big drafting-style Sather Tower (viewBox 240x440), right side.
@@ -114,7 +107,8 @@ lab = lab.rotate(-90, expand=True)
 cxl, cyl = Q(214, 216)
 img.paste(lab, (int(cxl - lab.width / 2), int(cyl - lab.height / 2)), lab)
 
-img.resize((W, H), Image.LANCZOS).save(OUT + "/og.png", optimize=True)
+# Saved under a new name whenever the picture changes, since chat apps keep old previews by address.
+img.resize((W, H), Image.LANCZOS).save(OUT + "/og-2.png", optimize=True)
 
 # Icons: the logo tower on the site background, rounded square for apple-touch.
 def icon(size, pad, rounded):

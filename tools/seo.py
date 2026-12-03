@@ -188,7 +188,7 @@ def page(tpl, t, today):
         "title": esc(t["title"]),
         "description": esc(desc),
         "canonical": esc(url),
-        "og_image": esc(img or ORIGIN + "/og.png"),
+        "og_image": esc(img or ORIGIN + "/og-2.png"),
         "twitter_card": "summary_large_image",
         "jsonld": "\n".join(ld_script(x) for x in (ld, crumbs) if x),
         "figure": figure,
