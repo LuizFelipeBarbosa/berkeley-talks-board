@@ -2,7 +2,7 @@
 # Rebuild the page from src/page.html + src/input.css (Tailwind v4, coss ui theme).
 # Writes two files beside src/:
 #   index.html     a full HTML document (doctype, charset, mobile viewport, Plausible
-#                  Analytics) for the
+#                  Analytics, link-preview tags and icons) for the
 #                  website (Netlify, berkeleytalks.com)
 #   artifact.html  the same page without the document wrapper, for the claude.ai
 #                  artifact, which adds its own
@@ -31,7 +31,26 @@ body = html.replace("/*__CSS__*/", style, 1)
 doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
        # Plausible Analytics (website only, not the claude.ai artifact).
-       '<script defer data-domain="berkeleytalks.com" src="https://plausible.io/js/script.js"></script>\n') + body + "\n</html>\n"
+       '<script defer data-domain="berkeleytalks.com" src="https://plausible.io/js/script.js"></script>\n'
+       # Link previews in chats and social apps, and icons (og.png etc. come from tools/make_og.py).
+       '<link rel="canonical" href="https://berkeleytalks.com/">\n'
+       '<link rel="icon" type="image/png" href="/favicon.png">\n'
+       '<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n'
+       '<meta name="theme-color" content="#ffffff">\n'
+       '<meta property="og:type" content="website">\n'
+       '<meta property="og:site_name" content="Berkeley Talks">\n'
+       '<meta property="og:title" content="Berkeley Talks: every public talk at Berkeley">\n'
+       '<meta property="og:description" content="Lectures, seminars and colloquia from across campus, on one page, refreshed every morning.">\n'
+       '<meta property="og:url" content="https://berkeleytalks.com/">\n'
+       '<meta property="og:image" content="https://berkeleytalks.com/og.png">\n'
+       '<meta property="og:image:type" content="image/png">\n'
+       '<meta property="og:image:width" content="1200">\n'
+       '<meta property="og:image:height" content="630">\n'
+       '<meta property="og:image:alt" content="Berkeley Talks: Every public talk at Berkeley, with a drawing of Sather Tower">\n'
+       '<meta name="twitter:card" content="summary_large_image">\n'
+       '<meta name="twitter:title" content="Berkeley Talks: every public talk at Berkeley">\n'
+       '<meta name="twitter:description" content="Lectures, seminars and colloquia from across campus, on one page, refreshed every morning.">\n'
+       '<meta name="twitter:image" content="https://berkeleytalks.com/og.png">\n') + body + "\n</html>\n"
 open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
 print(f"built index.html and artifact.html: {len(html)//1024} KB markup + {len(style)//1024} KB css")

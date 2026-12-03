@@ -52,3 +52,5 @@ Replace `talks.json`, commit and push to `main`. Netlify publishes the new list 
 Edit `src/`, run `bash tools/build.sh`, commit the rebuilt `index.html`.
 
 Analytics: `index.html` loads Plausible Analytics (`data-domain="berkeleytalks.com"`), added by `tools/build.sh`. No cookies.
+
+Link previews: `og.png` (1200x630) is the picture chats and social apps show for a shared link, with `apple-touch-icon.png` and `favicon.png`. They are drawn by `tools/make_og.py` (Pillow; pass the Cal Sans .ttf from Google Fonts and an output folder), and `tools/build.sh` adds the Open Graph and Twitter card tags to `index.html`.
