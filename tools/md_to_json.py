@@ -139,6 +139,7 @@ def main():
     if "--generated" in sys.argv:
         generated = dt.date.fromisoformat(sys.argv[sys.argv.index("--generated") + 1])
     talks = []
+    links = {}
     for line in open(src, encoding="utf-8"):
         if not line.startswith("| ") or line.startswith("| When") or line.startswith("| ---"):
             continue
@@ -155,7 +156,8 @@ def main():
         if m:
             typ = TYPES[m.group(1).lower()]
             talk = talk[m.end():]
-        title = re.sub(r"^\[(.*)\]\((.*)\)$", r"\1", talk)
+        lm = re.match(r"^\[(.*)\]\((https?://[^)\s]+)\)$", talk)
+        title = lm.group(1) if lm else re.sub(r"^\[(.*)\]\((.*)\)$", r"\1", talk)
         date, end, time = parse_when(when, generated)
         host = host.strip()
         unconfirmed = "unconfirmed" in host.lower() or "unconfirmed" in title.lower()
@@ -163,6 +165,8 @@ def main():
         online = bool(where_c and re.search(r"online|zoom|webinar|hybrid", where_c, re.I))
         via = VIA_RE.search(host)
         tid = hashlib.sha1(f"{date}|{time}|{title}".encode()).hexdigest()[:10]
+        if lm:
+            links[tid] = lm.group(2)
         talks.append({
             "id": tid, "title": title, "date": date, "end_date": end, "time": time,
             "speaker": clean(speaker), "location": where_c, "online": online,
@@ -175,6 +179,11 @@ def main():
             "count": len(talks), "talks": talks}
     json.dump(data, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"wrote {len(talks)} talks to {out}")
+    if "--links" in sys.argv:
+        # Event-page links by talk id, for tools/event_images.py. Not published.
+        lp = sys.argv[sys.argv.index("--links") + 1]
+        json.dump(links, open(lp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"wrote {len(links)} event links to {lp}")
 
 
 if __name__ == "__main__":

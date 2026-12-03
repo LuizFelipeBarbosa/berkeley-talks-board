@@ -49,7 +49,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/121/width/1260/height/630/crop/1/15804_Screen_Shot_2026-10-06_at_3.56.43_PM.png"
   },
   {
    "id": "0c989755e4",
@@ -65,7 +66,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/204/width/1260/height/630/crop/1/16173_12.02.26LandUseWebinarUCBCal.png"
   },
   {
    "id": "d05a08a7a1",
@@ -113,7 +115,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/163/width/1260/height/630/crop/1/15031_Irish_Vivian.jpg"
   },
   {
    "id": "fdc22050be",
@@ -145,7 +148,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/165/width/1260/height/630/crop/1/16228_karl_vachuska_5.jpg"
   },
   {
    "id": "278b860f03",
@@ -161,7 +165,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/113/width/1260/height/630/crop/1/16129_Jascha_profile.jpg"
   },
   {
    "id": "f78e72d974",
@@ -177,7 +182,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/125/width/1260/height/630/crop/1/16116_NicoleHolliday-29_crop_2.jpg"
   },
   {
    "id": "e985441626",
@@ -193,7 +199,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/22/width/1260/height/630/crop/1/16272_OQ11_BS3_012.jpg"
   },
   {
    "id": "52462f42d3",
@@ -225,7 +232,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/135/width/1260/height/630/crop/1/15371_lit_series_2_1.png"
   },
   {
    "id": "bb16012b68",
@@ -337,7 +345,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/100/width/1260/crop/1/15055_luis_flores.jpg"
   },
   {
    "id": "5a4f0bf2d3",
@@ -353,7 +362,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/84/width/1260/height/630/crop/1/15361_Boles_headshot2026_full-9.jpg"
   },
   {
    "id": "ea32b84cf9",
@@ -369,7 +379,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/88/width/1260/height/630/crop/1/16238_SO.jpg"
   },
   {
    "id": "4a170e57e8",
@@ -385,7 +396,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bioeng.berkeley.edu/wp-content/uploads/26brangwynne.jpg"
   },
   {
    "id": "8a485a0579",
@@ -465,7 +477,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Koberide_What-Do-We-See-When-We-Look-at-the-Sky_002_0.jpg?itok=qfXTDDLs"
   },
   {
    "id": "34be2a826e",
@@ -497,7 +510,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/16304_sarpong-chemistry-world-webinar.png"
   },
   {
    "id": "ce29465857",
@@ -513,7 +527,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://www.law.berkeley.edu/wp-content/uploads/2026/11/APLI-Logo.png"
   },
   {
    "id": "4074a35def",
@@ -529,7 +544,8 @@
    "unconfirmed": false,
    "type": "workshop",
    "registration": "required",
-   "via": "Luma"
+   "via": "Luma",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4m/b449fc6f-6007-4535-afa4-eb7d5cea33ca.png"
   },
   {
    "id": "6c0d2fa16c",
@@ -561,7 +577,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/180/width/1260/height/630/crop/1/16229_Johannes_BlomSoS_LG_A7_06012.jpg"
   },
   {
    "id": "748ee20811",
@@ -609,7 +626,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/139/width/1260/crop/1/15400_Nicholson.png"
   },
   {
    "id": "38946e2d51",
@@ -625,7 +643,8 @@
    "unconfirmed": false,
    "type": "demo day",
    "registration": "approval",
-   "via": "Luma"
+   "via": "Luma",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/xk/74b783a7-6bd2-4acf-8c7c-f4fd196fdbc4.png"
   },
   {
    "id": "7652b3a4a5",
@@ -737,7 +756,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/19/width/1260/height/630/crop/1/15102_getty-pic.jpg"
   },
   {
    "id": "27158d7544",
@@ -769,7 +789,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/47/width/1260/crop/1/15177_O23BcsLn.jpg"
   },
   {
    "id": "cca8971fcb",
@@ -801,7 +822,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/89/width/1260/height/630/crop/1/15414_jim.jpg"
   },
   {
    "id": "860e06f573",
@@ -817,7 +839,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/25/width/1260/height/630/crop/1/16280_903A5036-0277-4CBE-AA0E-806201EAE7D4.png"
   },
   {
    "id": "08cebe9083",
@@ -849,7 +872,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://cosmology.lbl.gov/DESI_sky_25.png"
   },
   {
    "id": "c893f5a3e9",
@@ -881,7 +905,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/189/width/1260/height/630/crop/1/16065_Creativity_and_Playwriting_A_Conversation_with_Stan_Lai_Instagram_Post_45.png"
   },
   {
    "id": "dd014d5c15",
@@ -929,7 +954,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/63/width/1260/height/630/crop/1/16224_Insta_Post_19.png"
   },
   {
    "id": "c6e99f0b3d",
@@ -961,7 +987,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/72/width/1260/height/630/crop/1/14767_Amara_Ali.png"
   },
   {
    "id": "3c9e6b684a",
@@ -993,7 +1020,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/23/width/1260/height/630/crop/1/16274_Heavy_Abstract.png"
   },
   {
    "id": "ed5fd26b8d",
@@ -1009,7 +1037,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/257/width/1260/crop/1/14571_MyungjiYang_CalendarImageVertical_2.png"
   },
   {
    "id": "4d98164b09",
@@ -1025,7 +1054,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://magnes.berkeley.edu/wp-content/uploads/2026/10/Pantheon-Ilse-Bing-1600x900-1.jpg"
   },
   {
    "id": "423500706d",
@@ -1041,7 +1071,8 @@
    "unconfirmed": false,
    "type": "meetup",
    "registration": "approval",
-   "via": "AI Tinkerers"
+   "via": "AI Tinkerers",
+   "image": "https://images.aitinkerers.org/cdn-cgi/image/format=jpeg/blog_images/ai-tinkerers-agent-infrastructure-night-png-zguQ.png"
   },
   {
    "id": "303915afa7",
@@ -1073,7 +1104,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Event_California-Live_2026-12-03_Arlie-Hochschild_001.jpg?itok=j5PE7OMw"
   },
   {
    "id": "34465b87f2",
@@ -1105,7 +1137,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://www.law.berkeley.edu/wp-content/uploads/2026/11/APLI-Logo.png"
   },
   {
    "id": "346ef89601",
@@ -1121,7 +1154,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/276/width/1260/height/630/crop/1/16190_CESARC2018-1_Poster3.jpg"
   },
   {
    "id": "022e9c68da",
@@ -1169,7 +1203,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/84/width/1260/height/630/crop/1/16062_fatemi-photo.jpg"
   },
   {
    "id": "ef6adb701c",
@@ -1185,7 +1220,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/21/width/1260/crop/1/15816_Paul_Novosad.jpg"
   },
   {
    "id": "78b9566686",
@@ -1217,7 +1253,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/258/width/1260/height/630/crop/1/16197_Image_1.png"
   },
   {
    "id": "65077676d7",
@@ -1249,7 +1286,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/38/width/1260/height/630/crop/1/15784_ToshiImage2.jpg"
   },
   {
    "id": "11b3277e04",
@@ -1281,7 +1319,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/253/width/1260/height/630/crop/1/14974_Reisinger_Dec_2026_website.png"
   },
   {
    "id": "6b1472e050",
@@ -1297,7 +1336,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/148/width/1260/height/630/crop/1/15242_aiyun_huang.jpg"
   },
   {
    "id": "beca5be31f",
@@ -1345,7 +1385,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Paradjanov_Arabesque-on-the-Pirosmani-Theme_001_1200.jpg?itok=S_bf5yLf"
   },
   {
    "id": "85f07c6b34",
@@ -1377,7 +1418,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/15695_Minasian_headshot.jpg"
   },
   {
    "id": "dd073ec688",
@@ -1409,7 +1451,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/291/width/1260/height/630/crop/1/16281_FInal_Edit_Class_Dismissed_Nov24_1.png"
   },
   {
    "id": "e0548dd730",
@@ -1441,7 +1484,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/276/width/1260/height/630/crop/1/16066_Blueprint_Cover_High_Res.jpg"
   },
   {
    "id": "414cb659cb",
@@ -1473,7 +1517,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "paid",
-   "via": null
+   "via": null,
+   "image": "https://calperformances.org/wp-content/uploads/performances/2026-27/dance/1080x676/aszure-barton-and-ambrose-akinmusire-a-a-a-b-bend-2627-2-1080x676-1.jpg"
   },
   {
    "id": "12b8660f2d",
@@ -1585,7 +1630,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Event_Artist-Conversation_2026-12-05_Keka-Enriquez_001.jpg?itok=MfTnmRgR"
   },
   {
    "id": "1a5d068b16",
@@ -1713,7 +1759,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://vision-cdn.berkeley.edu/app/uploads/2026/01/Oxyopia-Fullsize_1010x540-1440x770.jpg"
   },
   {
    "id": "dd33a254cd",
@@ -1729,7 +1776,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/165/width/1260/crop/1/16230_peng_huang.jpg"
   },
   {
    "id": "98d36a3dc4",
@@ -1777,7 +1825,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/120/width/1260/crop/1/15401_Ruiwei_Jiang.jpg"
   },
   {
    "id": "cedf6343f9",
@@ -1825,7 +1874,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://haas.berkeley.edu/wp-content/uploads/120350.jpeg"
   },
   {
    "id": "f58e0f21e7",
@@ -1841,7 +1891,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bcnm.berkeley.edu/images/ligne_derre_petit_cadran_et_chiffres_copie.jpg?w=1245"
   },
   {
    "id": "9e6dbf64c8",
@@ -1857,7 +1908,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/23/width/1260/height/630/crop/1/16275_BinningTalkImage.jpg"
   },
   {
    "id": "a44f8ca85a",
@@ -1921,7 +1973,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/139/width/1260/height/630/crop/1/16227_NONFICTION_SQUARE_December_Ana_Hebra_Flaster__.jpg"
   },
   {
    "id": "53d3b7a8b0",
@@ -1969,7 +2022,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://update.lib.berkeley.edu/wp-content/uploads/2026/11/Dec-8-graphic-1024x579.png"
   },
   {
    "id": "6392c9e76c",
@@ -2017,7 +2071,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/139/width/1260/height/630/crop/1/16225_Thumbnail_Maps_and_More_Poster_Russell_City.jpg"
   },
   {
    "id": "4aa9d01643",
@@ -2049,7 +2104,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/84/width/1260/height/630/crop/1/16132_shmin_uniform.jpg"
   },
   {
    "id": "1fb7b3f101",
@@ -2209,7 +2265,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "approval",
-   "via": "Luma"
+   "via": "Luma",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fr/c413f92b-9b3d-437c-aa13-b3f27e17fb35.png"
   },
   {
    "id": "4dc0f75d89",
@@ -2225,7 +2282,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/283/width/1260/height/630/crop/1/15913_620x460.png"
   },
   {
    "id": "2cce90c4ac",
@@ -2241,7 +2299,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/16242_MP_Headshot_Seminar_1.jpg"
   },
   {
    "id": "5040394ea3",
@@ -2273,7 +2332,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/26/width/1260/height/630/crop/1/16264_Event_Artist-Conversation_2026-12-05_Keka-Enriquez_001.jpg"
   },
   {
    "id": "2047e339fc",
@@ -2305,7 +2365,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/113/width/1260/height/630/crop/1/16142_jitendra_malik.jpg"
   },
   {
    "id": "63fa07f3ab",
@@ -2321,7 +2382,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/125/width/1260/height/630/crop/1/16300_julia_minson_02_web.jpg"
   },
   {
    "id": "72e9183760",
@@ -2353,7 +2415,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/212/width/1260/height/630/crop/1/16226_Campus_Conversation_Flyer.png"
   },
   {
    "id": "40c4da16e5",
@@ -2449,7 +2512,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/130/width/1260/height/630/crop/1/15114_Screenshot_2026-08-25_at_9.21.19AM.png"
   },
   {
    "id": "81ee11cb8c",
@@ -2609,7 +2673,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/23/width/1260/crop/1/16276_RealMiddleAges.jpg"
   },
   {
    "id": "9fe06bd343",
@@ -2625,7 +2690,8 @@
    "unconfirmed": false,
    "type": "hackathon",
    "registration": "approval",
-   "via": "Luma"
+   "via": "Luma",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/js/4707fb8b-bce9-400a-bbd3-5c5c56b9e887.png"
   },
   {
    "id": "da8cc8b5f4",
@@ -2689,7 +2755,8 @@
    "unconfirmed": false,
    "type": "hackathon",
    "registration": "approval",
-   "via": "Luma"
+   "via": "Luma",
+   "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/y5/3d44cd0d-8d9e-48aa-9696-fe6c0d9839cc.png"
   },
   {
    "id": "5207853998",
@@ -2705,7 +2772,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Day-1_Session-3.jpg?itok=d0Ws9xgk"
   },
   {
    "id": "bd91c1195e",
@@ -2737,7 +2805,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/48/width/1260/height/630/crop/1/12297_CitrinCenterLogo_1.jpg"
   },
   {
    "id": "e30e9a3420",
@@ -2833,7 +2902,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/the-risen-lord.jpg?itok=-WQCV2pD"
   },
   {
    "id": "9db7b715c1",
@@ -2849,7 +2919,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/165/width/1260/height/630/crop/1/16231_Mathew_Kiang.jpg"
   },
   {
    "id": "03ba1058f6",
@@ -2881,7 +2952,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/23/width/1260/height/630/crop/1/16277_Racialized_Scentscape_of_Fatimid_Automata.png"
   },
   {
    "id": "4b1574dc74",
@@ -2913,7 +2985,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/139/width/1260/height/630/crop/1/15940_NONFICTION__45_IG_POST_December_Matt_Shindell_Smithsonian.jpg"
   },
   {
    "id": "18abdb5e73",
@@ -2929,7 +3002,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://cosmology.lbl.gov/DESI_sky_25.png"
   },
   {
    "id": "253bd744f6",
@@ -2961,7 +3035,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://cosmology.lbl.gov/DESI_sky_25.png"
   },
   {
    "id": "25635e95d5",
@@ -3073,7 +3148,8 @@
    "unconfirmed": false,
    "type": "deadline",
    "registration": "required",
-   "via": "Devpost"
+   "via": "Devpost",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/large.png"
   },
   {
    "id": "38132a1e0f",
@@ -3089,7 +3165,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/15168_maimone-768x512_0.jpg"
   },
   {
    "id": "266e628ff3",
@@ -3137,7 +3214,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "required",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/139/width/1260/height/630/crop/1/16248_FICTION_JANUARY_2027_SQUARE_Caro_Claire_Burke.jpg"
   },
   {
    "id": "65aa2b7923",
@@ -3169,7 +3247,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/16320_Filo_Romiti_Photo.jpg"
   },
   {
    "id": "5fe58a9ad4",
@@ -3233,7 +3312,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/60/width/1260/height/630/crop/1/16110_D3.Foto-Mardones-edited_2_2.jpg"
   },
   {
    "id": "fb9ff9cc1b",
@@ -3313,7 +3393,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/height/630/crop/1/16097_Tim_Su_photo.jpg"
   },
   {
    "id": "89c71da9f3",
@@ -3377,7 +3458,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Nayland-Blake-Dust.jpg?itok=HPBFa2Gk"
   },
   {
    "id": "34e6365503",
@@ -3393,7 +3475,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Lang_Metropolis_1927_005.jpg?itok=5RJzc0T9"
   },
   {
    "id": "85ced9e530",
@@ -3425,7 +3508,8 @@
    "unconfirmed": false,
    "type": "deadline",
    "registration": "required",
-   "via": "Devpost"
+   "via": "Devpost",
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/large.png"
   },
   {
    "id": "bcfd19577b",
@@ -3473,7 +3557,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/26/width/1260/height/630/crop/1/16268_Matrix-001_Schneider_Ph_001_3.jpg"
   },
   {
    "id": "8719f79d5b",
@@ -3489,7 +3574,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/121/width/1260/height/630/crop/1/16223_B_Lang.jpeg.jpg"
   },
   {
    "id": "34b6b00de7",
@@ -3505,7 +3591,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/63/width/1260/height/630/crop/1/15523_Insta_Post_6.png"
   },
   {
    "id": "56d7e17aca",
@@ -3537,7 +3624,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/245/width/1260/height/630/crop/1/16099_Screenshot_2026-11-07_at_7.35.27AM.png"
   },
   {
    "id": "0486615dfb",
@@ -3553,7 +3641,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bcnm.berkeley.edu/images/DSC_0832_1_.jpg?w=1245"
   },
   {
    "id": "d8c98d25e9",
@@ -3569,7 +3658,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/22/width/1260/height/630/crop/1/15571_bade-series-2627.png"
   },
   {
    "id": "e6197f0b5a",
@@ -3585,7 +3675,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bcnm.berkeley.edu/images/DSC_0832_1_.jpg?w=1245"
   },
   {
    "id": "1e937dfe17",
@@ -3617,7 +3708,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/121/width/1260/height/630/crop/1/16285_Screenshot_2026-11-24_at_4.12.27PM.png"
   },
   {
    "id": "72cc527ed6",
@@ -3665,7 +3757,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/60/width/1260/height/630/crop/1/16075_81XwsmyML._SL1500_.jpg"
   },
   {
    "id": "b5893ea3db",
@@ -3713,7 +3806,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/26/width/1260/height/630/crop/1/16199_V2_Burnett_My-Brothers-Wedding_003.jpg"
   },
   {
    "id": "9ad5266558",
@@ -3745,7 +3839,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": "application",
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/60/width/1260/height/630/crop/1/16074_Danielle_Roper_Headshot.jpg"
   },
   {
    "id": "b8b6bcb4a3",
@@ -3777,7 +3872,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/58/width/1260/crop/1/16166_Mug_shot_MSH.jpg"
   },
   {
    "id": "d60b915802",
@@ -3793,7 +3889,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://events.berkeley.edu/live/image/gid/26/width/1260/height/630/crop/1/16200_Burnett_Killer-of-Sheep_001_0.jpg"
   },
   {
    "id": "eb467015ab",
@@ -3809,7 +3906,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Lubitsch_Trouble-in-Paradise_003.jpg?itok=FBMne-ze"
   },
   {
    "id": "2f3e1787c7",
@@ -3825,7 +3923,8 @@
    "unconfirmed": false,
    "type": "talk",
    "registration": null,
-   "via": null
+   "via": null,
+   "image": "https://bamlive.s3.amazonaws.com/styles/basic_page_slide/s3/Scott_Blade-Runner_001.jpg?itok=Bx39mx3M"
   }
  ]
 }

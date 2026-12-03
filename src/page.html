@@ -200,7 +200,7 @@
   var BADGE_OUTLINE = BADGE + " border-border bg-transparent text-muted-foreground dark:bg-input/32";
   var BADGE_WARN = BADGE + " border-dashed border-input bg-transparent text-muted-foreground";
   var BADGE_SKY = BADGE + " border-transparent bg-sky-soft text-sky";
-  var FRAME = "relative overflow-hidden rounded-2xl border bg-card bg-clip-padding text-card-foreground shadow-xs/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/8%)]";
+  var CARD = "relative flex w-full min-h-28 cursor-pointer overflow-hidden rounded-xl border bg-card bg-clip-padding text-left text-card-foreground shadow-xs/5 outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring sm:min-h-24 dark:hover:bg-input/32";
   var TYPE_LABEL = { hackathon: "Hackathon", meetup: "Meetup", workshop: "Workshop", "demo day": "Demo day", conference: "Conference", deadline: "Deadline", competition: "Competition" };
   var REG_LABEL = { required: "Register", application: "Apply", approval: "Approval", paid: "Paid" };
   var REG_TEXT = { required: "Registration or RSVP required on the host's page", application: "Application required on the host's page", approval: "Host approves sign-ups", paid: "Paid ticket" };
@@ -209,7 +209,8 @@
 
   /* ---------- covers: a picture for every talk, drawn from its subject ---------- */
   // Each area (or event type) has a hue and a line icon; the light spot moves per talk.
-  // A talk with an "image" of the form img/<name>.webp|jpg|png shows that picture instead.
+  // A talk with an "image" (the event page's own picture, an https address, or img/<name>)
+  // shows that picture on top; if it fails to load, the drawn cover shows through.
   var ICON = {
     atom: '<circle cx="12" cy="12" r="1.4"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/>',
     chip: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9.5 2.5V6M14.5 2.5V6M9.5 18v3.5M14.5 18v3.5M2.5 9.5H6M2.5 14.5H6M18 9.5h3.5M18 14.5h3.5"/>',
@@ -232,10 +233,15 @@
   };
   var TYPE_ART = { hackathon: [290, "code"], meetup: [75, "people"], deadline: [10, "flag"] };
   function hashN(s) { var h = 7; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
-  function cover(t, cls, iconCls) {
+  function imgSrc(v) {
+    if (typeof v !== "string" || v.length > 800) return null;
+    return /^img\/[\w.-]+\.(?:webp|jpe?g|png|avif|gif)$/i.test(v) || /^https:\/\/[a-z0-9.-]+(?::443)?\/[^\s"'<>\\]*$/i.test(v) ? v : null;
+  }
+  function cover(t, cls, iconCls, contain) {
     var a = TYPE_ART[t.type] || AREA_ART[t.area] || [hashN(t.area || "") % 360, "calendar"];
     var n = hashN(t.id || t.title);
-    var img = t.image && /^img\/[\w.-]+\.(?:webp|jpe?g|png|avif)$/i.test(t.image) ? '<img src="' + t.image + '" alt="" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover">' : "";
+    var src = imgSrc(t.image);
+    var img = src ? '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="absolute inset-0 size-full ' + (contain ? "object-contain" : "object-cover") + '">' : "";
     return '<span class="cover ' + cls + '" style="--h:' + a[0] + ";--x:" + (12 + n % 76) + "%;--y:" + (8 + (n >> 4) % 70) + '%" aria-hidden="true">'
       + '<svg viewBox="0 0 24 24" class="' + (iconCls || "size-6 sm:size-5") + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICON[a[1]] + "</svg>" + img + "</span>";
   }
@@ -318,19 +324,20 @@
     var host = esc(hostName(t.host));
     var sep = '<span class="px-1.5 text-muted-foreground/50">/</span>';
     var meta = [t.speaker, t.location].filter(Boolean).map(esc).join(sep);
-    return '<li><button type="button" data-open="' + t.id + '" class="grid w-full cursor-pointer grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-x-3.5 px-4 py-4 text-left outline-none transition-colors hover:bg-accent focus-visible:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset sm:grid-cols-[2.75rem_5.5rem_minmax(0,1fr)_13rem] sm:gap-x-5 sm:px-5 sm:py-3.5' + (past ? " opacity-80" : "") + '">'
-      + cover(t, "size-14 rounded-xl sm:size-11 sm:rounded-lg")
-      + '<span class="hidden pt-0.5 font-mono tabular-nums sm:block">' + timeCol + "</span>"
-      + '<span class="min-w-0">'
-      +   '<span class="mb-1 flex flex-wrap items-center gap-x-1.5 gap-y-1 sm:hidden"><span class="mr-0.5 font-mono text-[13px] font-medium tabular-nums">' + timeLine + "</span>" + tags(t) + "</span>"
-      +   '<span class="line-clamp-3 font-medium leading-snug text-pretty sm:line-clamp-none sm:pt-0.5">' + esc(t.title) + '<span class="hidden sm:inline">' + tags(t) + "</span></span>"
-      +   (t.speaker ? '<span class="mt-1 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.speaker) + "</span>" : "")
-      +   (t.location ? '<span class="mt-0.5 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.location) + "</span>" : "")
-      +   (meta ? '<span class="mt-1 hidden text-sm text-muted-foreground [overflow-wrap:anywhere] sm:block">' + meta + "</span>" : "")
-      +   '<span class="mt-1 block truncate text-xs text-muted-foreground/90 sm:hidden">' + host + "</span>"
-      + "</span>"
-      + '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
-      + "</button></li>";
+    return '<li><button type="button" data-open="' + t.id + '" class="' + CARD + (past ? " opacity-80" : "") + '">'
+      + cover(t, "w-26 self-stretch sm:w-36", "size-7")
+      + '<span class="grid min-w-0 flex-1 content-start gap-x-5 px-3.5 py-3 sm:grid-cols-[5.5rem_minmax(0,1fr)_12rem] sm:px-5 sm:py-4">'
+      +   '<span class="hidden pt-0.5 font-mono tabular-nums sm:block">' + timeCol + "</span>"
+      +   '<span class="min-w-0">'
+      +     '<span class="mb-1 flex flex-wrap items-center gap-x-1.5 gap-y-1 sm:hidden"><span class="mr-0.5 font-mono text-[13px] font-medium tabular-nums">' + timeLine + "</span>" + tags(t) + "</span>"
+      +     '<span class="line-clamp-3 font-medium leading-snug text-pretty sm:line-clamp-none sm:pt-0.5">' + esc(t.title) + '<span class="hidden sm:inline">' + tags(t) + "</span></span>"
+      +     (t.speaker ? '<span class="mt-1 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.speaker) + "</span>" : "")
+      +     (t.location ? '<span class="mt-0.5 block truncate text-sm text-muted-foreground sm:hidden">' + esc(t.location) + "</span>" : "")
+      +     (meta ? '<span class="mt-1 hidden text-sm text-muted-foreground [overflow-wrap:anywhere] sm:block">' + meta + "</span>" : "")
+      +     '<span class="mt-1 block truncate text-xs text-muted-foreground/90 sm:hidden">' + host + "</span>"
+      +   "</span>"
+      +   '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:block">' + host + "</span>"
+      + "</span></button></li>";
   }
   // Where the "now" line goes in today's list: before the first talk that hasn't started.
   function todayNowIndex(now) {
@@ -340,11 +347,11 @@
   }
   var lastGroups = {};
   // The pill sits on the line, or just inside the card when the line is at its top or bottom edge.
-  function pillPos(i, n) { return i === 0 ? "top-1.5" : i >= n ? "-top-6.5" : "-top-2.5"; }
+  function pillPos(i, n) { return "-top-2.5"; }
   function nowLineEl(i, n) {
     var li = document.createElement("li");
-    li.id = "nowLi"; li.setAttribute("aria-hidden", "true"); li.className = "relative h-0 border-0";
-    li.innerHTML = '<span class="now-pulse absolute inset-x-0 -top-px h-0.5 bg-sky"></span><span id="nowLabel" class="absolute left-3 rounded-full bg-sky px-1.5 font-mono text-[10px] leading-5 font-medium text-on-sky tabular-nums ' + pillPos(i, n) + '">' + $("clock").textContent + "</span>";
+    li.id = "nowLi"; li.setAttribute("aria-hidden", "true"); li.className = "relative -my-[5px] h-0 border-0";
+    li.innerHTML = '<span class="now-pulse absolute inset-x-0 -top-px h-0.5 bg-sky"></span><span id="nowLabel" class="absolute right-3 rounded-full bg-sky px-1.5 font-mono text-[10px] leading-5 font-medium text-on-sky tabular-nums ' + pillPos(i, n) + '">' + $("clock").textContent + "</span>";
     return li;
   }
   // Put the line in today's card at position i (among the talk rows), without rebuilding the list.
@@ -394,7 +401,7 @@
         + '<span class="font-mono text-sm text-muted-foreground">' + fmtDay(day, { month: "short", day: "numeric" }) + "</span>"
         + (rel ? '<span class="' + BADGE_SKY + '">' + rel + "</span>" : "")
         + '<span class="ml-auto text-xs text-muted-foreground tabular-nums">' + items.length + (items.length === 1 ? " talk" : " talks") + "</span></div>"
-        + '<ul' + (day === now.date ? ' id="todayList"' : "") + ' class="' + FRAME + ' divide-y">' + rows.join("") + "</ul></section>";
+        + '<ul' + (day === now.date ? ' id="todayList"' : "") + ' class="grid gap-2.5">' + rows.join("") + "</ul></section>";
     });
     $("list").innerHTML = html;
     placeNowLine(nowIdx);
@@ -425,7 +432,7 @@
     var t = byId[id]; if (!t) return;
     current = t;
     $("sKicker").innerHTML = '<span class="' + BADGE_OUTLINE + '">' + esc(t.area) + "</span>" + typeBadge(t) + (t.online ? '<span class="' + BADGE_SKY + '">Online option</span>' : "") + (t.unconfirmed ? '<span class="' + BADGE_WARN + '">Date unconfirmed</span>' : "");
-    $("sCover").innerHTML = cover(t, "h-28 w-full rounded-xl sm:h-32", "size-11");
+    $("sCover").innerHTML = cover(t, (imgSrc(t.image) ? "h-56 sm:h-64" : "h-28 sm:h-32") + " w-full rounded-xl", "size-11", true);
     $("sTitle").textContent = t.title;
     var when = esc(whenText(t, true)) + (t.time && /:10$/.test(t.time) ? ' <span class="text-muted-foreground">· <span class="text-sky">Berkeley Time</span></span>' : "");
     var facts = [["When", when], ["Speaker", t.speaker && esc(t.speaker)], ["Where", t.location && esc(t.location)], ["Host", esc(hostName(t.host))], ["Sign-up", REG_TEXT[t.registration]], ["Listed on", t.via && esc(t.via)]];
