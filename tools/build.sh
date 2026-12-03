@@ -32,6 +32,8 @@ assert "/*__CSS__*/" in html, "placeholder missing"
 body = html.replace("/*__CSS__*/", style, 1)
 doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+       # Google Search Console ownership check for berkeleytalks.com (keep it, or the site un-verifies).
+       '<meta name="google-site-verification" content="w5rImsVcxpiNw5wEwcj3ZfjhIfsQlQT-8etPztbPqdE" />\n'
        # Plausible Analytics (website only, not the claude.ai artifact).
        '<script defer data-domain="berkeleytalks.com" src="https://plausible.io/js/script.js"></script>\n'
        # Link previews in chats and social apps, and icons (og.png etc. come from tools/make_og.py).
