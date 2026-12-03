@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Berkeley Talks</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+<script>
+  // An old talk link (/talk/<id>/) opens that talk on the home page if it's still listed.
+  var m = /^\/talk\/([0-9a-f]+)\/?$/.exec(location.pathname);
+  location.replace("/" + (m ? "#t-" + m[1] : ""));
+</script>
+<main class="gutter mx-auto max-w-xl py-16">
+  <h1 class="font-heading text-3xl tracking-tight">That page isn't here</h1>
+  <p class="mt-3 text-muted-foreground">The talk may have passed. <a class="font-medium text-foreground underline underline-offset-4" href="/">See every upcoming talk at Berkeley</a>.</p>
+</main>
+</html>

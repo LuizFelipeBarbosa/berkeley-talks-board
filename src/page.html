@@ -1,6 +1,6 @@
-<title>Berkeley Talks Board</title>
+<title>Berkeley Talks: every public talk at UC Berkeley</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Every upcoming public talk at UC Berkeley on one page.">
+<meta name="description" content="Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, with times, speakers and places, refreshed every morning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
@@ -121,7 +121,7 @@
     </div>
 
     <!-- List -->
-    <div id="list" class="gutter mx-auto max-w-5xl pb-16"></div>
+    <div id="list" class="gutter mx-auto max-w-5xl pb-16"><!--SEO:LIST--><!--/SEO:LIST--></div>
   </main>
 
   <footer class="border-t">
@@ -338,7 +338,7 @@
     var host = esc(hostName(t.host));
     var sep = '<span class="px-1.5 text-muted-foreground/50">/</span>';
     var meta = [t.speaker, t.location].filter(Boolean).map(esc).join(sep);
-    return '<li><button type="button" data-open="' + t.id + '" class="' + CARD + (past ? " opacity-80" : "") + '">'
+    return '<li><a href="/talk/' + t.id + '/" data-open="' + t.id + '" class="' + CARD + (past ? " opacity-80" : "") + '">'
       + cover(t, "w-30 self-stretch sm:w-44", "size-7")
       + '<span class="grid min-w-0 flex-1 content-start gap-x-5 overflow-hidden px-3.5 py-3 sm:grid-cols-[5.5rem_minmax(0,1fr)_12rem] sm:px-5 sm:py-4">'
       +   '<span class="hidden pt-0.5 font-mono tabular-nums sm:block">' + timeCol + "</span>"
@@ -351,7 +351,7 @@
       +     '<span class="mt-1 block truncate text-xs text-muted-foreground/90 sm:hidden">' + host + "</span>"
       +   "</span>"
       +   '<span class="hidden pt-0.5 text-right text-sm text-muted-foreground text-pretty sm:line-clamp-3">' + host + "</span>"
-      + "</span></button></li>";
+      + "</span></a></li>";
   }
   // Where the "now" line goes in today's list: before the first talk that hasn't started.
   function todayNowIndex(now) {
@@ -496,7 +496,12 @@
 
   /* ---------- events ---------- */
   document.addEventListener("click", function (e) {
-    var o = e.target.closest("[data-open]"); if (o) { openTalk(o.getAttribute("data-open")); return; }
+    var o = e.target.closest("[data-open]");
+    if (o) {
+      // Cards link to the talk's own page; a plain click opens the sheet instead.
+      if (o.tagName === "A" && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) return;
+      e.preventDefault(); openTalk(o.getAttribute("data-open")); return;
+    }
     var dd = e.target.closest("[data-day]");
     if (dd) {
       var day = dd.getAttribute("data-day");

@@ -6,6 +6,8 @@
 #                  website (Netlify, berkeleytalks.com)
 #   artifact.html  the same page without the document wrapper, for the claude.ai
 #                  artifact, which adds its own
+#   site.css       the same compiled CSS as a file, for the talk pages that
+#                  tools/seo.py makes from src/talk.html (Tailwind scans that too)
 # Only needed when the page's look or code changes. The daily data refresh does
 # not run this: it only replaces talks.json.
 #
@@ -19,7 +21,7 @@ if [ ! -x "$TW_DIR/node_modules/.bin/tailwindcss" ]; then
 fi
 OUT_CSS="$(mktemp)"
 # Tailwind resolves @import "tailwindcss" from node_modules, so build in a copy beside it.
-mkdir -p "$TW_DIR/src" && cp "$SITE/src/input.css" "$SITE/src/page.html" "$TW_DIR/src/"
+mkdir -p "$TW_DIR/src" && cp "$SITE/src/input.css" "$SITE/src/page.html" "$SITE/src/talk.html" "$TW_DIR/src/"
 (cd "$TW_DIR" && node_modules/.bin/tailwindcss -i src/input.css -o "$OUT_CSS" --minify)
 python3 -I - "$SITE/src/page.html" "$OUT_CSS" "$SITE" <<'PY'
 import sys, os
@@ -50,8 +52,13 @@ doc = ('<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n'
        '<meta name="twitter:card" content="summary_large_image">\n'
        '<meta name="twitter:title" content="Berkeley Talks: every public talk at Berkeley">\n'
        '<meta name="twitter:description" content="Lectures, seminars and colloquia from across campus, on one page, refreshed every morning.">\n'
-       '<meta name="twitter:image" content="https://berkeleytalks.com/og.png">\n') + body + "\n</html>\n"
+       '<meta name="twitter:image" content="https://berkeleytalks.com/og.png">\n'
+       # Search engines: the site's name (talk pages and sitemap.xml come from tools/seo.py).
+       '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite",'
+       '"name":"Berkeley Talks","alternateName":"berkeleytalks.com","url":"https://berkeleytalks.com/",'
+       '"description":"Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, refreshed every morning."}</script>\n') + body + "\n</html>\n"
 open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
+open(os.path.join(site, "site.css"), "w", encoding="utf-8").write(open(css, encoding="utf-8").read())
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
 print(f"built index.html and artifact.html: {len(html)//1024} KB markup + {len(style)//1024} KB css")
 PY
