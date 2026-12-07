@@ -40,6 +40,8 @@ doc = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
        '<meta name="google-site-verification" content="w5rImsVcxpiNw5wEwcj3ZfjhIfsQlQT-8etPztbPqdE" />\n'
        # Plausible Analytics (website only, not the claude.ai artifact).
        '<script defer data-domain="berkeleytalks.com" src="https://plausible.io/js/script.js"></script>\n'
+       # Google Tag Manager (website only).
+       "<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-PNWH7MDR');</script>\n<!-- End Google Tag Manager -->\n"
        # Link previews in chats and social apps, and icons (og.png etc. come from tools/make_og.py).
        '<link rel="canonical" href="https://berkeleytalks.com/">\n'
        '<link rel="icon" type="image/png" href="/favicon.png">\n'
@@ -62,7 +64,7 @@ doc = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
        # Search engines: the site's name (talk pages and sitemap.xml come from tools/seo.py).
        '<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite",'
        '"name":"Berkeley Talks","alternateName":"berkeleytalks.com","url":"https://berkeleytalks.com/",'
-       '"description":"Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, refreshed every morning."}</script>\n') + head_part + "\n</head>\n<body>" + BODY + body_part + "\n</body>\n</html>\n"
+       '"description":"Every upcoming public lecture, seminar and colloquium at UC Berkeley on one page, refreshed every morning."}</script>\n') + head_part + "\n</head>\n<body>\n" + '<!-- Google Tag Manager (noscript) -->\n<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNWH7MDR"\nheight="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n<!-- End Google Tag Manager (noscript) -->' + BODY + body_part + "\n</body>\n</html>\n"
 open(os.path.join(site, "artifact.html"), "w", encoding="utf-8").write(body)
 open(os.path.join(site, "site.css"), "w", encoding="utf-8").write(open(css, encoding="utf-8").read())
 open(os.path.join(site, "index.html"), "w", encoding="utf-8").write(doc)
